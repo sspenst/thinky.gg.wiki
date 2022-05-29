@@ -1,1 +1,1 @@
-Welcome to the Pathology wiki!
+Welcome to the pathology wiki!
