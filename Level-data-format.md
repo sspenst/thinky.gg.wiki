@@ -2,7 +2,7 @@ Each square in a level corresponds to one character in the level data string. Ro
 
 You can find the codes for each level data type here:
 
-https://github.com/sspenst/pathology/blob/6c60efe3d854111aee30b91d640a0bb05005a380/constants/levelDataType.ts#L2-L17
+https://github.com/sspenst/pathology/blob/main/constants/levelDataType.ts#L2-L24
 
 Here's an example of a level and its corresponding level data:
 
