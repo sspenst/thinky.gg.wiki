@@ -25,7 +25,7 @@ If less than 10 users have played a level, it will show `⏳ Pending` instead of
 
 ## [Play Attempts](https://github.com/sspenst/pathology/blob/main/pages/api/play-attempt/index.ts)
 
-While playing a level, requests are made every 30 seconds to track play time. If you complete a level and continue to play the same level, the extra play time is not included in the difficulty estimate calculation. However, this extra play time is still tracked to handle the case where a new record is set.
+While playing a level, requests are made every 30 seconds to track play time. If you complete a level and continue to play the same level, the extra play time is not included in the difficulty estimate calculation. However, this extra play time is still tracked in case a new record is set.
 
 To account for inactivity: If you stop playing, play time stops being tracked.
 
