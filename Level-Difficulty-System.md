@@ -31,4 +31,4 @@ To account for inactivity: If you stop playing, play time stops being tracked.
 
 To account for thinking periods: If you stop playing but start playing again within 15 minutes, it is counted as if you had played for the whole time while you were idle.
 
-Note that the level author is not included in the difficulty estimate. A level must have at least one clear from a user other than the author in order to have a non-Pending unless a new record
+Note that the level author is not included in the difficulty estimate. A level must have at least one clear from a user other than the author in order to have a non-Pending difficulty. The only case where this is not true is if a new record is set, in which case the level author's play time after publishing would be included in the difficulty estimate calculation.
