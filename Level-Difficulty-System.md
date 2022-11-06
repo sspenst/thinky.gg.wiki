@@ -1,4 +1,4 @@
-Pathology has 10 level difficulty categories.
+Pathology has an automatic system to assign difficulties to levels based on the play time of users.
 
 ## [Difficulty Categories](https://github.com/sspenst/pathology/blob/main/components/difficultyDisplay.tsx)
 
