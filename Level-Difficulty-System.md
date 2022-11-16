@@ -4,7 +4,8 @@ Pathology has an automatic system to assign difficulties to levels based on user
 
 || Name | Threshold (sec) |
 | - | - | - |
-|🐥| Kindergarten | 1 |
+|⏳| Pending | - |
+|🐥| Kindergarten | 0 |
 |✏️| Elementary | 45 |
 |📝| Junior High | 120 |
 |📚| Highschool | 360 |
