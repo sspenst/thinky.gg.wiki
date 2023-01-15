@@ -2,7 +2,7 @@ Pathology has an automatic system to assign difficulties to levels based on user
 
 ## [Difficulty Categories](https://github.com/sspenst/pathology/blob/main/components/difficultyDisplay.tsx)
 
-|| Name | Threshold (sec) |
+|| Name | Threshold |
 | - | - | - |
 |⏳| Pending | - |
 |🐥| Kindergarten | 0 |
