@@ -24,7 +24,7 @@ $$solveCountFactor=\frac{0.5}{1 + e^{0.2(solveCount - 20)}}+1$$
 
 The difficulty estimate is then compared against the above thresholds to find the difficulty category. To show an example, if a level has 5 solves and a total play time of 3600 seconds it would have a difficulty estimate of:
 
-$$(\frac{3600}{5})(\frac{0.5}{1 + e^{0.2(5 - 20)}}+1) \approx 1063$$
+$$\left( \frac{3600}{5} \right) \left( \frac{0.5}{1 + e^{0.2(5 - 20)}}+1 \right) \approx 1063$$
 
 This results in the `🎓 Bachelors` difficulty category.
 
