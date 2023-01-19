@@ -18,9 +18,15 @@ Pathology has an automatic system to assign difficulties to levels based on user
 
 ## [Difficulty Estimate](https://github.com/sspenst/pathology/blob/main/helpers/getDifficultyEstimate.ts)
 
-A level's difficulty estimate is calculated by dividing its total play time by its number of solves and multiplying the result by a factor. This factor is based under the assumption that veterans will play and solve levels sooner than beginners, so difficulty should be scaled higher for a lower solve count. It is calculated using the following formula: $$solveCountFactor=\frac{0.5}{1 + e^{0.2(solveCount - 20)}}+1$$ The difficulty estimate is then compared against the above thresholds to find the difficulty category.
+A level's difficulty estimate is calculated by dividing its total play time by its number of solves and multiplying the result by a factor. This factor is based under the assumption that veterans will play and solve levels sooner than beginners, so difficulty should be scaled higher for a lower solve count. It is calculated using the following formula:
 
-For example, if a level has 5 solves and a total play time of 3600 seconds, it would have a difficulty estimate of 3600 / 5 = 720, which would make the difficulty category `🎓 Bachelors`.
+$$solveCountFactor=\frac{0.5}{1 + e^{0.2(solveCount - 20)}}+1$$
+
+The difficulty estimate is then compared against the above thresholds to find the difficulty category. To show an example, if a level has 5 solves and a total play time of 3600 seconds it would have a difficulty estimate of:
+
+$$(\frac{3600}{5})(\frac{0.5}{1 + e^{0.2(5 - 20)}}+1) \approx 1063$$
+
+This results in the `🎓 Bachelors` difficulty category.
 
 If less than 10 users have played a level, it will show `⏳ Pending` instead of a difficulty category.
 
