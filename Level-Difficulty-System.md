@@ -11,10 +11,10 @@ Pathology has an automatic system to assign difficulties to levels based on user
 |📚| Highschool | 360 |
 |🎓| Bachelors | 600 |
 |💉| Masters | 1200 |
-|🔬| PhD | 2400 |
-|🧬| Professor | 4800 |
-|📜| Grandmaster | 9600 |
-|🧠| Super Grandmaster | 19200 |
+|🔬| PhD | 3000 |
+|🧬| Professor | 6000 |
+|📜| Grandmaster | 12000 |
+|🧠| Super Grandmaster | 30000 |
 
 ## [Difficulty Estimate](https://github.com/sspenst/pathology/blob/main/helpers/getDifficultyEstimate.ts)
 
