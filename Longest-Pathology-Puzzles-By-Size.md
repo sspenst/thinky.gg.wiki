@@ -88,6 +88,28 @@ Expanded version of dgriff24's $4 \times 4$.
 00201
 ```
 
+3 More designs by davidspencer6174
+```
+00010
+41023
+01120
+00020
+```
+
+```
+00410
+00232
+02220
+00200
+```
+
+```
+02010
+42023
+00120
+10020
+```
+
 ### $4 \times 6$
 By davidspencer6174.
 ```
@@ -176,8 +198,8 @@ We have the following results for small PP2 puzzles:
 |:---:|:-:|:--:|:--:|:---:|:---:|:---:|:---:|:------:|:-:|
 |**1**| 1 |  2 |  3 |   4 |   5 |   6 |   7 |        | $N - 1$ |
 |**2**| 2 |  4 |  6 |  10 |  16 |   ? |   ? |        | ? |
-|**3**|   | 10 | 16 |  24 |  34 |   ? |   ? |        | ? |
-|**4**|   |    | 30 |  55 |  96 | 110 |   ? |        | ? |
+|**3**|   | 10 | 16 |  32 |  46 |   ? |   ? |        | ? |
+|**4**|   |    | 30 |  55 |  98 | 110 |   ? |        | ? |
 |**5**|   |    |    | 110 |   ? |   ? |   ? |        | ? |
 |**6**|   |    |    |     | 151 |   ? |   ? |        | ? |
 |**7**|   |    |    |     |     | 160 | 240 |        | ? |
@@ -222,19 +244,19 @@ We have the following results for small PP2 puzzles:
 ```
 
 ### $3 \times 5$
-[LifereaperX's 3x5](https://pathology.gg/level/lifereaperx/3x5) (attributed to salamander).
+By davidspencer6174 and mathmasterzach.
 ```
-04530
-0C825
-02551
+08555
+0BH29
+04535
 ```
 
 ### $3 \times 6$
-[LifereaperX's 3x6](https://pathology.gg/level/lifereaperx/3x6)
+By davidspencer6174 and mathmasterzach.
 ```
-002551
-08B0D5
-004530
+008555
+01BH29
+004535
 ```
 
 ### $4 \times 4$
@@ -256,12 +278,12 @@ hi19hi19's improvement of [mathmasterzach's improvement](https://pathology.gg/le
 ```
 
 ### $4 \times 6$
-Contained in on [kjs0722's R1](https://pathology.gg/level/kjs0722/r1)
+sspenst's starting position for part of [kjs0722's R1](https://pathology.gg/level/kjs0722/r1)
 ```
-000465
-02CD35
-000275
-100000
+000000
+49J220
+53B000
+580080
 ```
 
 ### $4 \times 7$
