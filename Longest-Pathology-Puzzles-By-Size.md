@@ -199,7 +199,7 @@ We have the following results for small PP2 puzzles:
 |**1**| 1 |  2 |  3 |   4 |   5 |   6 |   7 |        | $N - 1$ |
 |**2**| 2 |  4 |  6 |  10 |  16 |   ? |   ? |        | ? |
 |**3**|   | 10 | 16 |  32 |  46 |   ? |   ? |        | ? |
-|**4**|   |    | 30 |  55 |  98 | 110 |   ? |        | ? |
+|**4**|   |    | 30 |  58 | 104 | 110 |   ? |        | ? |
 |**5**|   |    |    | 110 |   ? |   ? |   ? |        | ? |
 |**6**|   |    |    |     | 151 |   ? |   ? |        | ? |
 |**7**|   |    |    |     |     | 160 | 240 |        | ? |
@@ -269,21 +269,21 @@ By davidspencer6174 and mathmasterzach.
 ```
 
 ### $4 \times 5$
-hi19hi19's improvement of [mathmasterzach's improvement](https://pathology.gg/level/mathmasterzach/4x5-54) of [LifereaperX's 4x5](https://pathology.gg/level/lifereaperx/4x5)
+mathmasterzach's starting position for part of [kjs0722's R2](https://pathology.gg/level/kjs0722/r2)
 ```
-00013
-0J415
-02C60
-00855
+00000
+00295
+0B730
+00465
 ```
 
 ### $4 \times 6$
-sspenst's starting position for part of [kjs0722's R1](https://pathology.gg/level/kjs0722/r1)
+sspenst's starting position for part of [kjs0722's R2](https://pathology.gg/level/kjs0722/r2)
 ```
-000000
-49I220
-53B000
-580080
+580000
+532DE0
+57H000
+546000
 ```
 
 ### $4 \times 7$
