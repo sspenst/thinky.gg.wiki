@@ -281,7 +281,7 @@ hi19hi19's improvement of [mathmasterzach's improvement](https://pathology.gg/le
 sspenst's starting position for part of [kjs0722's R1](https://pathology.gg/level/kjs0722/r1)
 ```
 000000
-49J220
+49I220
 53B000
 580080
 ```
