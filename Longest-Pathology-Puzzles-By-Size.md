@@ -16,8 +16,8 @@ We have the following results for small PP1 puzzles:
 |**2**| 2 | 4 |  5 |  7 |  9 | 10 | 12 |        | $\lfloor(\frac{3N}{2})\rfloor$ |
 |**3**|   | 8 | 11 | 14 | 17 | 20 | 23 |        | $3N - 1$ |
 |**4**|   |   | 14 | 18 | 26 | 30 | 34 |        | ? |
-|**5**|   |   |    | 22 | 31 | 36 | 44 |        | ? |
-|**6**|   |   |    |    |  ? |  ? |  ? |        | ? |
+|**5**|   |   |    | 34 | 40 | 36 | 44 |        | ? |
+|**6**|   |   |    |    | 47 |  ? |  ? |        | ? |
 |**7**|   |   |    |    |    |  ? |  ? |        | ? |
 |**8**|   |   |    |    |    |    |  ? |        | ? |
 <!--|$\vdots$||    |    |    |    |    |    |        |   |
@@ -138,37 +138,23 @@ Expanded version of davidspencer6174's $4 \times 6$
 ```
 
 ### $5 \times 5$
-Two very different solutions, both by davidspencer6174.
+[Hem's 5x5 PP1…34?](https://pathology.gg/level/hem/5x5-pp134).
 ```
-02010
-02000
-00222
-41320
-10200
-```
-```
-30001
-11100
-00422
-01200
-00201
+02400
+22220
+02320
+00100
+10001
 ```
 
 ### $5 \times 6$
-Two similar solutions, both by Hem.
+By davidspencer6174
 ```
-131000
-001010
-224022
-002100
-102001
-```
-```
-131000
-001010
-224010
-002110
-102000
+100000
+001022
+023200
+022221
+004101
 ```
 
 ### $5 \times 7$
@@ -191,13 +177,24 @@ By Hem.
 10200001
 ```
 
+### $6 \times 6$
+By davidspencer6174
+```
+000001
+012200
+002310
+142200
+022001
+020011
+```
+
 ## PP2/Pathology
 
 We have the following results for small PP2 puzzles:
 |     | 2 |  3 |  4 |  5  |  6  |  7  |  8 |$\cdots$| N |
 |:---:|:-:|:--:|:--:|:---:|:---:|:---:|:---:|:------:|:-:|
 |**1**| 1 |  2 |  3 |   4 |   5 |   6 |   7 |        | $N - 1$ |
-|**2**| 2 |  4 |  6 |  10 |  16 |   ? |   ? |        | ? |
+|**2**| 2 |  4 |  6 |  10 |  16 |  19 |  24 |        | $\Theta(N^2)$ |
 |**3**|   | 10 | 16 |  32 |  46 |   ? |   ? |        | ? |
 |**4**|   |    | 30 |  58 | 104 | 110 |   ? |        | ? |
 |**5**|   |    |    | 110 |   ? |   ? |   ? |        | ? |
@@ -206,26 +203,57 @@ We have the following results for small PP2 puzzles:
 |**8**|   |    |    |     |     |     |   ? |        | ? |
 
 
-### $2 \times 4$
-[LifereaperX's 2x4](https://pathology.gg/level/lifereaperx/2x4)
-```
-0041
-0253
-```
+### $2 \times N$
+The longest $2 \times 2$ and $2 \times 3$ match the results for PP1.
 
-### $2 \times 5$
-[LifereaperX's 2x5](https://pathology.gg/level/lifereaperx/2x5)
-```
-00013
-00245
-```
-
-### $2 \times 6$
+The longest $2 \times 4$, 5, and 6, were found by LifereaperX:
+[LifereaperX's 2x4](https://pathology.gg/level/lifereaperx/2x4),
+[LifereaperX's 2x5](https://pathology.gg/level/lifereaperx/2x5),
 [LifereaperX's 2x6](https://pathology.gg/level/lifereaperx/2x6)
+
+sspenst provides a general construction for an $2 \times N$ with $N > 5$.
+
+#### if $N = 0 \mod 3$ then we can achieve $\frac{N^2 + 2N}{3}$ steps
+
+For $N = 6$ we have:
 ```
-000013
-420255
+310000
+552024
 ```
+To scale this puzzle, insert $3 \times 2$ segments of the form:
+```
+000
+520
+```
+Between the last hole and the first box, ex.
+```
+310000 -> 310000000 -> 310000000000
+552024 -> 555202024 -> 555520202024
+```
+
+
+#### if $N = 1 \mod 3$ then we can achieve $\frac{N^2 + 2N - 6}{3}$
+
+For $N = 7$ we have:
+```
+3100000
+5502024
+```
+The construction is similar to that of $N = 0 \mod 3$, but now there is a space between the boxes and the holes
+
+#### if $N = 2 \mod 3$ then we can achieve $\frac{N^2 + 2N - 14}{3}$
+
+For $N = 8$ we have:
+```
+31020050
+55042020
+```
+For $N = 11$ we have:
+```
+31020005000
+55540202020
+```
+The construction following $N = 11$ is similar to those above.
 
 ### $3 \times 3$
 [LifereaperX's 3x3](https://pathology.gg/level/lifereaperx/3x3)
