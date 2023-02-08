@@ -295,6 +295,13 @@ By davidspencer6174 and mathmasterzach.
 11A0
 3540
 ```
+An alternative by davidspencer6174
+```
+5800
+5320
+7700
+5460
+```
 
 ### $4 \times 5$
 mathmasterzach's starting position for part of [kjs0722's R2](https://pathology.gg/level/kjs0722/r2)
