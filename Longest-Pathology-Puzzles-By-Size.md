@@ -195,7 +195,7 @@ We have the following results for small PP2 puzzles:
 |:---:|:-:|:--:|:--:|:---:|:---:|:---:|:---:|:------:|:-:|
 |**1**| 1 |  2 |  3 |   4 |   5 |   6 |   7 |        | $N - 1$ |
 |**2**| 2 |  4 |  6 |  10 |  16 |  19 |  24 |        | $\Theta(N^2)$ |
-|**3**|   | 10 | 16 |  32 |  46 |   ? |   ? |        | ? |
+|**3**|   | 10 | 16 |  32 |  46 |  56 |  70 |        | $N^2 + 3N - 17$ |
 |**4**|   |    | 30 |  58 | 104 | 110 |   ? |        | ? |
 |**5**|   |    |    | 110 |   ? |   ? |   ? |        | ? |
 |**6**|   |    |    |     | 151 |   ? |   ? |        | ? |
@@ -286,6 +286,24 @@ By davidspencer6174 and mathmasterzach.
 01BH29
 004535
 ```
+
+### $3 \times 7$
+By sspenst (based on the $3 \times 6$)
+```
+0008555
+011BH29
+0004535
+```
+
+### $3 \times N > 8$
+By sspenst
+```
+14000000
+05979760
+30600000
+```
+This pattern can be extended with additional alternating `7` and `9` columns to for a solution of length `N^2 + 3N - 17`
+
 
 ### $4 \times 4$
 [LifereaperX's 4x4](https://pathology.gg/level/lifereaperx/4x4) (attributed to ybbun).
