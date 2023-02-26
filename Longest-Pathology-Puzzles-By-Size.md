@@ -17,11 +17,13 @@ We have the following results for small PP1 puzzles:
 |**3**|   | 8 | 11 | 14 | 17 | 20 | 23 |        | $3N - 1$ |
 |**4**|   |   | 14 | 18 | 26 | 30 | 34 |        | ? |
 |**5**|   |   |    | 34 | 40 | 46 | 54 |        | ? |
-|**6**|   |   |    |    | 47 |  ? |  ? |        | ? |
-|**7**|   |   |    |    |    |  ? |  ? |        | ? |
+|**6**|   |   |    |    | 47 | 55 |  ? |        | ? |
+|**7**|   |   |    |    |    | 59 |  ? |        | ? |
 |**8**|   |   |    |    |    |    |  ? |        | ? |
 <!--|$\vdots$||    |    |    |    |    |    |        |   |
 |**N**|   |   |    |    |    |    |    |        | $\Omega(N^4)$ |-->
+
+The results for rectangular boards with at most 25 spaces have been confirmed optimal by mathmasterzach by exhaustive computer search.
 
 ### $1 \times N$
 Trivial construction of the form: `40...03`
@@ -188,6 +190,29 @@ By davidspencer6174
 020011
 ```
 
+### $6 \times 7$
+By davidspencer6174
+```
+0001020
+0104220
+0222200
+0232001
+0010011
+1000111
+```
+
+### $7 \times 7$
+By qqwref (based on the $6 \times 7$)
+```
+0001020
+0104220
+0222200
+0232001
+0010011
+1010111
+1000111
+```
+
 ## PP2/Pathology
 
 We have the following results for small PP2 puzzles:
@@ -197,7 +222,7 @@ We have the following results for small PP2 puzzles:
 |**2**| 2 |  4 |  6 |  10 |  16 |  19 |  24 |        | $\Theta(N^2)$ |
 |**3**|   | 10 | 16 |  32 |  46 |  56 |  70 |        | $N^2 + 3N - 17$ |
 |**4**|   |    | 30 |  58 | 104 | 110 |   ? |        | ? |
-|**5**|   |    |    | 110 |   ? |   ? |   ? |        | ? |
+|**5**|   |    |    | 118 |   ? |   ? |   ? |        | ? |
 |**6**|   |    |    |     | 151 |   ? |   ? |        | ? |
 |**7**|   |    |    |     |     | 160 | 240 |        | ? |
 |**8**|   |    |    |     |     |     |   ? |        | ? |
@@ -349,13 +374,13 @@ sspenst's modification of [mathmasterzach's 4x7-106](https://pathology.gg/level/
 ```
 
 ### $5 \times 5$
-[LifereaperX's 5x5](https://pathology.gg/level/lifereaperx/5x5)
+[kjs0722's R3](https://pathology.gg/level/kjs0722/r3-2)
 ```
-00025
-02955
-02515
-0BB15
-00413
+00000
+08020
+02JA4
+00837
+06055
 ```
 
 ### $6 \times 6$
