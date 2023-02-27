@@ -17,7 +17,7 @@ We have the following results for small PP1 puzzles:
 |**3**|   | 8 | 11 | 14 | 17 | 20 | 23 |        | $3N - 1$ |
 |**4**|   |   | 14 | 18 | 26 | 30 | 34 |        | ? |
 |**5**|   |   |    | 34 | 40 | 46 | 54 |        | ? |
-|**6**|   |   |    |    | 47 | 55 |  ? |        | ? |
+|**6**|   |   |    |    | 47 | 55 | 64 |        | ? |
 |**7**|   |   |    |    |    | 59 |  ? |        | ? |
 |**8**|   |   |    |    |    |    |  ? |        | ? |
 <!--|$\vdots$||    |    |    |    |    |    |        |   |
@@ -201,6 +201,17 @@ By davidspencer6174
 1000111
 ```
 
+### $6 \times 8$
+By davidspencer6174
+```
+02000201
+12200200
+42311022
+02200010
+00101110
+10000000
+```
+
 ### $7 \times 7$
 By qqwref (based on the $6 \times 7$)
 ```
@@ -221,11 +232,11 @@ We have the following results for small PP2 puzzles:
 |**1**| 1 |  2 |  3 |   4 |   5 |   6 |   7 |        | $N - 1$ |
 |**2**| 2 |  4 |  6 |  10 |  16 |  19 |  24 |        | $\Theta(N^2)$ |
 |**3**|   | 10 | 16 |  32 |  46 |  56 |  70 |        | $N^2 + 3N - 17$ |
-|**4**|   |    | 30 |  58 | 104 | 110 |   ? |        | ? |
-|**5**|   |    |    | 118 |   ? |   ? |   ? |        | ? |
-|**6**|   |    |    |     | 151 |   ? |   ? |        | ? |
-|**7**|   |    |    |     |     | 160 | 240 |        | ? |
-|**8**|   |    |    |     |     |     |   ? |        | ? |
+|**4**|   |    | 30 |  58 | 104 | 110 | 133 |        | ? |
+|**5**|   |    |    | 118 | 149 | 173 | 197 |        | ? |
+|**6**|   |    |    |     | 168 | 250 | 274 |        | ? |
+|**7**|   |    |    |     |     | 262 |   ? |        | ? |
+|**8**|   |    |    |     |     |     | 504? |        | ? |
 
 
 ### $2 \times N$
@@ -373,6 +384,15 @@ sspenst's modification of [mathmasterzach's 4x7-106](https://pathology.gg/level/
 1460585
 ```
 
+### $4 \times 8$
+[hi19hi19's Pipe Wrench](https://pathology.gg/level/hi19hi19/pipe-wrench)
+```
+00000013
+0C796415
+0060A205
+00000000
+```
+
 ### $5 \times 5$
 [kjs0722's R3](https://pathology.gg/level/kjs0722/r3-2)
 ```
@@ -383,39 +403,79 @@ sspenst's modification of [mathmasterzach's 4x7-106](https://pathology.gg/level/
 06055
 ```
 
-### $6 \times 6$
-[davidspencer6174's Generic](https://pathology.gg/level/davidspencer6174/generic)
+### $5 \times 6$
+Deleted level, modified by mathmasterzach
 ```
-000050
-022055
-00D015
-40B015
-0BB215
 000013
+0C1415
+002215
+015605
+000000
 ```
 
-### $7 \times 7$
-[davidspencer6174's Escalator](https://pathology.gg/level/davidspencer6174/escalator)
+### $5 \times 7$
+Extended version of the $5 \times 6$ found by qqwref
 ```
-3555555
-1111155
-00004D0
-00B0BD0
-02B2B00
-02020D0
+0000013
+0C11415
+0002215
+0115605
 0000000
 ```
 
-### $7 \times 8$
-[Reach's Pathological Simplicity](https://pathology.gg/level/reach/pathological-simplicity)
+### $5 \times 8$
+Extended version of the $5 \times 6$ found by qqwref
 ```
-55001111
-31000011
-11011224
-10010010
-10EE0010
-10010000
-11000111
+00000013
+0C111415
+00002215
+01115605
+00000000
+```
+
+### $6 \times 6$
+By qqwref
+```
+000000
+0C0010
+011250
+425670
+111100
+355050
+```
+
+### $6 \times 7$
+By qqwref (with slight modification by mathmasterzach)
+```
+0000413
+0CC1215
+0201515
+0002715
+0115605
+0000005
+```
+
+### $6 \times 8$
+By qqwref
+```
+00000413
+0C0C1215
+02101515
+00002715
+01115605
+00000005
+```
+
+### $7 \times 7$
+By qqwref (possibly not fully optimized for step count)
+```
+0000000
+0C21020
+000C010
+0111000
+0000220
+1111140
+3555555
 ```
 
 ## Asymptotics
