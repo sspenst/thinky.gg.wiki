@@ -467,7 +467,7 @@ By qqwref
 ```
 
 ### $7 \times 7$
-By qqwref (possibly not fully optimized for step count)
+By qqwref
 ```
 0000000
 0C21020
@@ -476,6 +476,19 @@ By qqwref (possibly not fully optimized for step count)
 0000220
 1111140
 3555555
+```
+
+### $8 \times 8$
+[qqwref's Tiny Torment](https://pathology.gg/level/qqwref/tiny-torment) (possibly not fully optimized for step count)
+```
+00013555
+0C201155
+02000155
+02220155
+02000145
+00222100
+02100050
+000000I0
 ```
 
 ## Asymptotics
