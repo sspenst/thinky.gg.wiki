@@ -17,9 +17,9 @@ We have the following results for small PP1 puzzles:
 |**3**|   | 8 | 11 | 14 | 17 | 20 | 23 |        | $3N - 1$ |
 |**4**|   |   | 14 | 18 | 26 | 30 | 34 |        | ? |
 |**5**|   |   |    | 34 | 40 | 46 | 54 |        | ? |
-|**6**|   |   |    |    | 47 | 55 | 64 |        | ? |
-|**7**|   |   |    |    |    | 59 |  ? |        | ? |
-|**8**|   |   |    |    |    |    |  ? |        | ? |
+|**6**|   |   |    |    | 49 | 57 | 65 |        | ? |
+|**7**|   |   |    |    |    | 66 | 76 |        | ? |
+|**8**|   |   |    |    |    |    | 90 |        | ? |
 <!--|$\vdots$||    |    |    |    |    |    |        |   |
 |**N**|   |   |    |    |    |    |    |        | $\Omega(N^4)$ |-->
 
@@ -82,7 +82,7 @@ Two very different solutions, found by Flashback and dgriff24 respectively.
 ```
 
 ### $4 \times 5$
-Expanded version of dgriff24's $4 \times 4$.
+Expanded version of dgriff24's $4 \times 4$
 ```
 11130
 00422
@@ -113,7 +113,7 @@ Expanded version of dgriff24's $4 \times 4$.
 ```
 
 ### $4 \times 6$
-By davidspencer6174.
+By davidspencer6174
 ```
 000130
 010422
@@ -140,7 +140,7 @@ Expanded version of davidspencer6174's $4 \times 6$
 ```
 
 ### $5 \times 5$
-[Hem's 5x5 PP1…34?](https://pathology.gg/level/hem/5x5-pp134).
+[Hem's 5x5 PP1…34?](https://pathology.gg/level/hem/5x5-pp134)
 ```
 02400
 22220
@@ -150,7 +150,7 @@ Expanded version of davidspencer6174's $4 \times 6$
 ```
 
 ### $5 \times 6$
-By davidspencer6174.
+By davidspencer6174
 ```
 100000
 001022
@@ -160,7 +160,7 @@ By davidspencer6174.
 ```
 
 ### $5 \times 7$
-By davidspencer6174.
+By davidspencer6174
 ```
 0041000
 0222210
@@ -170,7 +170,7 @@ By davidspencer6174.
 ```
 
 ### $5 \times 8$
-By davidspencer6174.
+By davidspencer6174
 ```
 02001000
 12200010
@@ -180,48 +180,73 @@ By davidspencer6174.
 ```
 
 ### $6 \times 6$
-By davidspencer6174
+By Hem
 ```
-000001
-012200
-002310
-142200
-022001
+100001
+002200
+022310
+042200
+122001
 020011
 ```
 
 ### $6 \times 7$
-By davidspencer6174
+By Hem
 ```
-0001020
-0104220
-0222200
-0232001
-0010011
-1000111
+1000011
+0022001
+0223100
+0422022
+1220020
+0200010
 ```
 
 ### $6 \times 8$
-By davidspencer6174
+By Hem
 ```
-02000201
-12200200
-42311022
-02200010
-00101110
-10000000
+10000111
+00220011
+02231001
+04220200
+12200220
+02000020
 ```
 
 ### $7 \times 7$
-By qqwref (based on the $6 \times 7$)
+By davidspencer6174
 ```
-0001020
-0104220
-0222200
-0232001
-0010011
-1010111
-1000111
+0200010
+1220020
+1022020
+0002200
+0142310
+0112200
+0000001
+```
+
+### $7 \times 8$
+By davidspencer6174
+```
+10200010
+01220020
+00022020
+01002200
+01142310
+00112200
+00000001
+```
+
+### $8 \times 8$
+[Hem's Boundary Unstable](https://pathology.gg/level/hem/boundary-unstable)
+```
+02000020
+12200220
+10220200
+00022001
+01002200
+01142310
+00112200
+10000001
 ```
 
 ## PP2/Pathology
@@ -308,7 +333,7 @@ The construction following $N = 11$ is similar to those above.
 ```
 
 ### $3 \times 5$
-By davidspencer6174 and mathmasterzach.
+By davidspencer6174 and mathmasterzach
 ```
 08555
 0BH29
@@ -316,7 +341,7 @@ By davidspencer6174 and mathmasterzach.
 ```
 
 ### $3 \times 6$
-By davidspencer6174 and mathmasterzach.
+By davidspencer6174 and mathmasterzach
 ```
 008555
 01BH29
@@ -342,7 +367,7 @@ This pattern can be extended with additional alternating `7` and `9` columns to 
 
 
 ### $4 \times 4$
-[LifereaperX's 4x4](https://pathology.gg/level/lifereaperx/4x4) (attributed to ybbun).
+[LifereaperX's 4x4](https://pathology.gg/level/lifereaperx/4x4) (attributed to ybbun)
 ```
 5520
 0020
