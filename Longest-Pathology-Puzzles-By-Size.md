@@ -150,7 +150,7 @@ Ex.
 ```
 
 ### $5 \times 5$
-[Hem's 5x5 PP1…34?](https://pathology.gg/level/hem/5x5-pp134)
+[Hem's hemlock](https://pathology.gg/level/hem/hemlock)
 ```
 02400
 22220
