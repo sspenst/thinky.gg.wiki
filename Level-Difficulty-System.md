@@ -36,6 +36,6 @@ While playing a level, requests are made every 15 seconds to track play time. If
 
 To account for inactivity: If you stop playing, play time stops being tracked.
 
-To account for thinking periods: If you stop playing but start playing again within 15 minutes, it is counted as if you had played for the whole time while you were idle.
+To account for thinking periods: If you stop playing but start playing again within 3 minutes, it is counted as if you had played for the whole time while you were idle.
 
 Note that the level author's play time is not included in the difficulty estimate. The only case where this is not true is if a new record is set, in which case the author's play time after publishing would be included in the difficulty estimate.
