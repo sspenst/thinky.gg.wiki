@@ -472,12 +472,12 @@ Extended version of the $5 \times 6$ found by qqwref
 ### $6 \times 6$
 [kjs0722's R8](https://pathology.gg/level/kjs0722/r8)
 ```
-000135
-0C2015
-020015
-020015
-01B245
-000000
+550060
+02A7G0
+0F4090
+0EH000
+001111
+055553
 ```
 
 ### $7 \times 8$
