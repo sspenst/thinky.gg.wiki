@@ -1,3 +1,7 @@
+### Burger
+
+[Movables](#movables) that can only be pushed from opposite sides (left/right or up/down).
+
 ### Hole
 
 A hole can be filled with a block to create an empty square.
@@ -35,3 +39,7 @@ The sequel to [Psychopath](#psychopath), which added many new levels along with 
 ### Restricted Movable
 
 Any block that is not an [omni block](#omni-block).
+
+### Taco
+
+[Movables](#movables) that can be pushed from exactly 3 sides.
