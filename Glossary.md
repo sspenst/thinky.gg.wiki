@@ -1,5 +1,3 @@
-A list of common terms used by the community.
-
 ### Hole
 
 A hole can be filled with a block to create an empty square.
