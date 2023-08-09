@@ -6,6 +6,10 @@
 
 A hole can be filled with a block to create an empty square.
 
+### L Block
+
+[Movables](#movables) that can be pushed from exactly 2 sides and are not a [burger](#burger).
+
 ### Movable
 
 A block that can be moved by a player.
