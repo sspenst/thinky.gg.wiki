@@ -32,7 +32,7 @@ The original block pushing game, created as a Flash game in 2005 by k2xl. Psycho
 
 ### Psychopath 2
 
-The sequel to [Psychopath](#psychopath). Added holes
+The sequel to [Psychopath](#psychopath), which added many new levels along with [holes](#hole) and [restricted movables](#restricted-movable). You can play all the levels [here](https://pathology.gg/campaign/psychopath-2).
 
 ### Restricted Movable
 
