@@ -1,41 +1,39 @@
-# Glossary
-
 A list of common terms used by the community.
 
-## Hole
+### Hole
 
 A hole can be filled with a block to create an empty square.
 
-## Movable
+### Movable
 
 A block that can be moved by a player.
 
-## Omni Block
+### Omni Block
 
 Blocks that can be pushed in any direction. Shorthand for omnidirectional.
 
-## Pipelining
+### Pipelining
 
 A trick where the act of fetching a block simultaneously pushes another block in a helpful direction. The term derives from instruction pipelining in computer processors, in which multiple instructions are overlapped during execution.
 
 CosmoVibe has created a guide to [displacement pipelining](https://docs.google.com/document/d/1RU-o2B1Mepys_0ueo3XliwaqfrNUrBY3SHWJxXR6ED4). Warning: contains spoilers for official campaign levels.
 
-## PP1
+### PP1
 
 Shorthand for [Psychopath](#psychopath). Often used in reference to classic levels with only walls and [omni blocks](#omni-block).
 
-## PP2
+### PP2
 
 Shorthand for [Psychopath 2](#psychopath-2).
 
-## Psychopath
+### Psychopath
 
 The original block pushing game, created as a Flash game in 2005 by k2xl. Psychopath contained 71 levels that had to be completed in strict order. The only block types were walls and [omni blocks](#omni-block). You can play all the levels [here](https://pathology.gg/collection/k2xl/psychopath).
 
-## Psychopath 2
+### Psychopath 2
 
 The sequel to [Psychopath](#psychopath). Added holes
 
-## Restricted Movable
+### Restricted Movable
 
 Any block that is not an [omni block](#omni-block).
