@@ -2,6 +2,10 @@
 
 [Movables](#movables) that can only be pushed from opposite sides (left/right or up/down).
 
+### Completed
+
+Reached the exit on a level.
+
 ### Hole
 
 A hole can be filled with a block to create an empty square.
@@ -43,6 +47,10 @@ The sequel to [Psychopath](#psychopath), which added many new levels along with 
 ### Restricted Movable
 
 Any block that is not an [omni block](#omni-block).
+
+### Solved
+
+Reach the exit on a level in the least known steps.
 
 ### Taco
 
