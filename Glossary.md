@@ -4,7 +4,7 @@
 
 ### Completed
 
-Reached the exit on a level.
+Reached the exit on a level in any number of steps.
 
 ### Hole
 
