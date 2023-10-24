@@ -13,6 +13,8 @@
 - Average time played for each level
 - Each user's best step count displayed next to their reviews
 
+**Private Collections**
+
 **[Search](https://pathology.gg/search)**
 - Filter by block type
 - Filter by level dimensions
