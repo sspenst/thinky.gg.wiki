@@ -269,7 +269,7 @@ We have the following results for small PP2 puzzles:
 |**2**| 2 |  4 |  6 |  10 |  16 |  19 |  24  |        | $\Theta(N^2)$ |
 |**3**|   | 10 | 16 |  32 |  46 |  56 |  70  |        | $N^2 + 3N - 17$ |
 |**4**|   |    | 30 |  58 | 104 | 110 | 133  |        | ? |
-|**5**|   |    |    | 118 | 149 | 173 | 197  |        | ? |
+|**5**|   |    |    | 120 | 149 | 173 | 197  |        | ? |
 |**6**|   |    |    |     | 300 |   ? |   ?  |        | ? |
 |**7**|   |    |    |     |     |   ? | 386  |        | ? |
 |**8**|   |    |    |     |     |     | 504? |        | ? |
@@ -430,13 +430,13 @@ sspenst's modification of [mathmasterzach's 4x7-106](https://pathology.gg/level/
 ```
 
 ### $5 \times 5$
-[kjs0722's R3](https://pathology.gg/level/kjs0722/r3-2)
+[Reach's Allpollo's Labyrinth](https://pathology.gg/level/reach/allpollos-labyrinth)
 ```
 00000
-08020
-02JA4
-00837
-06055
+020D0
+02JH4
+J0837
+05055
 ```
 
 ### $5 \times 6$
