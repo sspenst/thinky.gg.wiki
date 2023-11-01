@@ -1,6 +1,6 @@
 ### Burger
 
-[Movables](#movables) that can only be pushed from opposite sides (left/right or up/down).
+[Movables](#movable) that can only be pushed from opposite sides (left/right or up/down).
 
 ### Completed
 
@@ -12,7 +12,7 @@ A hole can be filled with a block to create an empty square.
 
 ### L Block
 
-[Movables](#movables) that can be pushed from exactly 2 sides and are not a [burger](#burger).
+[Movables](#movable) that can be pushed from exactly 2 sides and are not a [burger](#burger).
 
 ### Movable
 
@@ -54,4 +54,4 @@ Reach the exit on a level in the least known steps.
 
 ### Taco
 
-[Movables](#movables) that can be pushed from exactly 3 sides.
+[Movables](#movable) that can be pushed from exactly 3 sides.
