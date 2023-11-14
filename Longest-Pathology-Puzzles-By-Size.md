@@ -269,7 +269,7 @@ We have the following results for small PP2 puzzles:
 |**2**| 2 |  4 |  6 |  10 |  16 |  19 |  24  |        | $\Theta(N^2)$ |
 |**3**|   | 10 | 16 |  32 |  46 |  56 |  70  |        | $N^2 + 3N - 17$ |
 |**4**|   |    | 30 |  58 | 104 | 110 | 133  |        | ? |
-|**5**|   |    |    | 120 | 149 | 173 | 197  |        | ? |
+|**5**|   |    |    | 120 | 164 | 173 | 197  |        | ? |
 |**6**|   |    |    |     | 300 |   ? |   ?  |        | ? |
 |**7**|   |    |    |     |     |   ? | 386  |        | ? |
 |**8**|   |    |    |     |     |     | 504? |        | ? |
@@ -440,13 +440,13 @@ J0837
 ```
 
 ### $5 \times 6$
-Deleted level, modified by mathmasterzach
+[Reach's Tachyon Odometer](https://pathology.gg/level/reach/tachyon-odometer-2)
 ```
-000013
-0C1415
-002215
-015605
-000000
+310000
+5199D0
+5150D0
+54H270
+500000
 ```
 
 ### $5 \times 7$
