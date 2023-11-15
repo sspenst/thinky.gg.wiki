@@ -268,8 +268,8 @@ We have the following results for small PP2 puzzles:
 |**1**| 1 |  2 |  3 |   4 |   5 |   6 |   7  |        | $N - 1$ |
 |**2**| 2 |  4 |  6 |  10 |  16 |  19 |  24  |        | $\Theta(N^2)$ |
 |**3**|   | 10 | 16 |  32 |  46 |  56 |  70  |        | $N^2 + 3N - 17$ |
-|**4**|   |    | 30 |  58 | 104 | 110 | 133  |        | ? |
-|**5**|   |    |    | 120 | 164 | 173 | 197  |        | ? |
+|**4**|   |    | 30 |  58 | 104 | 142 | 168  |        | ? |
+|**5**|   |    |    | 120 | 184 | 173 | 197  |        | ? |
 |**6**|   |    |    |     | 300 |   ? |   ?  |        | ? |
 |**7**|   |    |    |     |     |   ? | 386  |        | ? |
 |**8**|   |    |    |     |     |     | 504? |        | ? |
@@ -412,21 +412,21 @@ sspenst's starting position for part of [kjs0722's R2](https://pathology.gg/leve
 ```
 
 ### $4 \times 7$
-sspenst's modification of [mathmasterzach's 4x7-106](https://pathology.gg/level/mathmasterzach/4x7-106)
+[Reach's Chronon](https://pathology.gg/level/reach/chronon)
 ```
-0000565
-0EC0735
-00C0H75
-1460585
+5000600
+59F2800
+53E0HB0
+5840000
 ```
 
 ### $4 \times 8$
-[hi19hi19's Pipe Wrench](https://pathology.gg/level/hi19hi19/pipe-wrench)
+[davidspencer6174's Country Mile](https://pathology.gg/level/davidspencer6174/country-mile)
 ```
-00000013
-0C796415
-0060A205
-00000000
+54000085
+59F20A15
+53E000A0
+58008500
 ```
 
 ### $5 \times 5$
@@ -440,13 +440,13 @@ J0837
 ```
 
 ### $5 \times 6$
-[Reach's Tachyon Odometer](https://pathology.gg/level/reach/tachyon-odometer-2)
+[Neonesque's Finding a Purpose](https://pathology.gg/level/neonesque/finding-a-purpose)
 ```
-310000
-5199D0
-5150D0
-54H270
 500000
+5429F0
+5150A0
+517H70
+310000
 ```
 
 ### $5 \times 7$
