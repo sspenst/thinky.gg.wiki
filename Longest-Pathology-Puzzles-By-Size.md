@@ -268,8 +268,8 @@ We have the following results for small PP2 puzzles:
 |**1**| 1 |  2 |  3 |   4 |   5 |   6 |   7  |        | $N - 1$ |
 |**2**| 2 |  4 |  6 |  10 |  16 |  19 |  24  |        | $\Theta(N^2)$ |
 |**3**|   | 10 | 16 |  32 |  46 |  56 |  71  |        | $N^2 + 3N - 17$ |
-|**4**|   |    | 30 |  58 | 104 | 142 | 168  |        | ? |
-|**5**|   |    |    | 120 | 184 | 173 | 197  |        | ? |
+|**4**|   |    | 32 |  65 | 104 | 142 | 189  |        | ? |
+|**5**|   |    |    | 120 | 184 |   ? | 197  |        | ? |
 |**6**|   |    |    |     | 300 |   ? |   ?  |        | ? |
 |**7**|   |    |    |     |     |   ? | 386  |        | ? |
 |**8**|   |    |    |     |     |     | 504? |        | ? |
@@ -378,28 +378,21 @@ This pattern can be extended with additional alternating `7` and `9` columns to 
 
 
 ### $4 \times 4$
-[LifereaperX's 4x4](https://pathology.gg/level/lifereaperx/4x4) (attributed to ybbun)
+[RisingStar111's 4x4](https://pathology.gg/level/risingstar111/4x4)
 ```
-5520
-0020
-11A0
-3540
-```
-An alternative by davidspencer6174
-```
-5800
-5320
-7700
-5460
+0600
+5JD0
+3A40
+5080
 ```
 
 ### $4 \times 5$
-mathmasterzach's starting position for part of [kjs0722's R2](https://pathology.gg/level/kjs0722/r2)
+[Frodo's 4x5 Record](https://pathology.gg/level/frodo/4x5-record)
 ```
 00000
-00295
-0B730
-00465
+70I20
+0CI40
+53080
 ```
 
 ### $4 \times 6$
@@ -421,12 +414,12 @@ sspenst's starting position for part of [kjs0722's R2](https://pathology.gg/leve
 ```
 
 ### $4 \times 8$
-[davidspencer6174's Country Mile](https://pathology.gg/level/davidspencer6174/country-mile)
+[Reach's Yang-Mills Theory](https://pathology.gg/level/reach/yangmills-theory)
 ```
-54000085
-59F20A15
-53E000A0
-58008500
+50008565
+59F000I4
+53EH20F0
+58000000
 ```
 
 ### $5 \times 5$
@@ -449,18 +442,8 @@ J0837
 310000
 ```
 
-### $5 \times 7$
-Extended version of the $5 \times 6$ found by qqwref
-```
-0000013
-0C11415
-0002215
-0115605
-0000000
-```
-
 ### $5 \times 8$
-Extended version of the $5 \times 6$ found by qqwref
+Extended version of an old $5 \times 6$ found by qqwref
 ```
 00000013
 0C111415
