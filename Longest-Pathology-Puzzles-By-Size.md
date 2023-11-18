@@ -267,7 +267,7 @@ We have the following results for small PP2 puzzles:
 |:---:|:-:|:--:|:--:|:---:|:---:|:---:|:----:|:------:|:-:|
 |**1**| 1 |  2 |  3 |   4 |   5 |   6 |   7  |        | $N - 1$ |
 |**2**| 2 |  4 |  6 |  10 |  16 |  19 |  24  |        | $\Theta(N^2)$ |
-|**3**|   | 10 | 16 |  32 |  49 |  82 |  91  |        | $ >= N^2 + 3N - 17$ |
+|**3**|   | 10 | 16 |  32 |  49 |  67 |  91  |        | $ >= N^2 + 3N - 17$ |
 |**4**|   |    | 32 |  70 | 152 |   ? | 189  |        | ? |
 |**5**|   |    |    | 122 | 200 |   ? |   ?  |        | ? |
 |**6**|   |    |    |     | 300 |   ? |   ?  |        | ? |
@@ -352,7 +352,7 @@ By davidspencer6174 and mathmasterzach
 ```
 
 ### $3 \times 6$
-By davidspencer6174
+Found by davidspencer6174 via computer search
 ```
 000085
 0CBA01
@@ -360,11 +360,11 @@ By davidspencer6174
 ```
 
 ### $3 \times 7$
-[davidspencer6174's Baker's Dozen](https://pathology.gg/level/davidspencer6174/bakers-dozen)
+Found by davidspencer6174 via computer search
 ```
-05020000
-02BF0H41
-0B5B1053
+5604153
+0272D01
+0080005
 ```
 
 ### $3 \times 8$
