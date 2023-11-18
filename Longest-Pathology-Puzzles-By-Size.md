@@ -269,7 +269,7 @@ We have the following results for small PP2 puzzles:
 |**2**| 2 |  4 |  6 |  10 |  16 |  19 |  24  |        | $\Theta(N^2)$ |
 |**3**|   | 10 | 16 |  32 |  49 |  82 |  91  |        | $ >= N^2 + 3N - 17$ |
 |**4**|   |    | 32 |  70 | 152 |   ? | 189  |        | ? |
-|**5**|   |    |    | 122 | 184 |   ? | 197  |        | ? |
+|**5**|   |    |    | 122 | 200 |   ? | 197  |        | ? |
 |**6**|   |    |    |     | 300 |   ? |   ?  |        | ? |
 |**7**|   |    |    |     |     |   ? | 386  |        | ? |
 |**8**|   |    |    |     |     |     | 504? |        | ? |
@@ -422,13 +422,13 @@ CG625
 ```
 
 ### $5 \times 6$
-[Neonesque's Finding a Purpose](https://pathology.gg/level/neonesque/finding-a-purpose)
+[Neonesque's Breaking a Barrier](https://pathology.gg/level/neonesque/breaking-a-barrier)
 ```
-500000
-5429F0
-5150A0
-517H70
-310000
+000005
+01C245
+020515
+0BB715
+000013
 ```
 
 ### $5 \times 8$
