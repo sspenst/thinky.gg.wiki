@@ -267,9 +267,9 @@ We have the following results for small PP2 puzzles:
 |:---:|:-:|:--:|:--:|:---:|:---:|:---:|:----:|:------:|:-:|
 |**1**| 1 |  2 |  3 |   4 |   5 |   6 |   7  |        | $N - 1$ |
 |**2**| 2 |  4 |  6 |  10 |  16 |  19 |  24  |        | $\Theta(N^2)$ |
-|**3**|   | 10 | 16 |  32 |  46 |  56 |  71  |        | $N^2 + 3N - 17$ |
-|**4**|   |    | 32 |  65 | 104 | 142 | 189  |        | ? |
-|**5**|   |    |    | 120 | 184 |   ? | 197  |        | ? |
+|**3**|   | 10 | 16 |  32 |  49 |  82 |  91  |        | $ >= N^2 + 3N - 17$ |
+|**4**|   |    | 32 |  70 | 152 | 142 | 189  |        | ? |
+|**5**|   |    |    | 122 | 184 |   ? | 197  |        | ? |
 |**6**|   |    |    |     | 300 |   ? |   ?  |        | ? |
 |**7**|   |    |    |     |     |   ? | 386  |        | ? |
 |**8**|   |    |    |     |     |     | 504? |        | ? |
@@ -352,30 +352,28 @@ By davidspencer6174 and mathmasterzach
 ```
 
 ### $3 \times 6$
-By davidspencer6174 and mathmasterzach
+By davidspencer6174
 ```
-008555
-01BH29
-004535
+000085
+0CBA01
+004153
 ```
 
 ### $3 \times 7$
-By sspenst (based on the $3 \times 6$)
+[davidspencer6174's Baker's Dozen](https://pathology.gg/level/davidspencer6174/bakers-dozen)
 ```
-0008555
-011BH29
-0004535
+05020000
+02BF0H41
+0B5B1053
 ```
 
-### $3 \times N \geq 8$
-By sspenst
+### $3 \times 8$
+[davidspencer6174's Insular Gigantism](https://pathology.gg/level/davidspencer6174/insular-gigantism)
 ```
-14000000
-05979760
-30600000
+00C00005
+022F0A0C
+004G1053
 ```
-This pattern can be extended with additional alternating `7` and `9` columns to for a solution of length `N^2 + 3N - 17`
-
 
 ### $4 \times 4$
 [RisingStar111's 4x4](https://pathology.gg/level/risingstar111/4x4)
@@ -387,21 +385,21 @@ This pattern can be extended with additional alternating `7` and `9` columns to 
 ```
 
 ### $4 \times 5$
-[Frodo's 4x5 Record](https://pathology.gg/level/frodo/4x5-record)
+[davidspencer6174's Beyond Measure](https://pathology.gg/level/davidspencer6174/beyond-measure)
 ```
-00000
-70I20
-0CI40
-53080
+52020
+0F4E3
+CG625
+585B5
 ```
 
 ### $4 \times 6$
-sspenst's starting position for part of [kjs0722's R2](https://pathology.gg/level/kjs0722/r2)
+[davidspencer6174's Break Infinity](https://pathology.gg/level/davidspencer6174/break-infinity)
 ```
-580000
-532DE0
-57H000
-546000
+000000
+0E0I90
+0F2G35
+000465
 ```
 
 ### $4 \times 7$
@@ -423,13 +421,13 @@ sspenst's starting position for part of [kjs0722's R2](https://pathology.gg/leve
 ```
 
 ### $5 \times 5$
-[Reach's Allpollo's Labyrinth](https://pathology.gg/level/reach/allpollos-labyrinth)
+[davidspencer6174's Heaping Tablespoon](https://pathology.gg/level/davidspencer6174/heaping-tablespoon)
 ```
+30200
+51020
+4I2F0
+010F0
 00000
-020D0
-02JH4
-J0837
-05055
 ```
 
 ### $5 \times 6$
