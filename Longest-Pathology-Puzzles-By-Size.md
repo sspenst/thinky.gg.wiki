@@ -269,7 +269,7 @@ We have the following results for small PP2 puzzles:
 |**2**| 2 |  4 |  6 |  10 |  16 |  19 |  24  |        | $\Theta(N^2)$ |
 |**3**|   | 10 | 16 |  32 |  49 |  67 |  91  |        | $\geq N^2 + 3N - 17$ |
 |**4**|   |    | 32 |  70 | 152 | 210 |   ?  |        | ? |
-|**5**|   |    |    | 122 | 206 |   ? |   ?  |        | ? |
+|**5**|   |    |    | 132 | 206 |   ? |   ?  |        | ? |
 |**6**|   |    |    |     | 300 |   ? |   ?  |        | ? |
 |**7**|   |    |    |     |     |   ? | 386  |        | ? |
 |**8**|   |    |    |     |     |     | 504? |        | ? |
@@ -412,13 +412,13 @@ CG625
 ```
 
 ### $5 \times 5$
-[davidspencer6174's Heaping Tablespoon (via computer search)](https://pathology.gg/level/davidspencer6174/heaping-tablespoon)
+[davidspencer6174's Leap Year (via computer search)](https://pathology.gg/level/davidspencer6174/leap-year)
 ```
-30200
-51020
-4I2F0
-010F0
-00000
+5C400
+53F10
+07I00
+50220
+10000
 ```
 
 ### $5 \times 6$
