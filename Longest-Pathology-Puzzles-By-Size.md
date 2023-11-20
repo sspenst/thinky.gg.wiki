@@ -21,7 +21,7 @@ We have the following results for small PP1 puzzles:
 |**7**|   |   |    |    |    | 67 | 78 |        | ? |
 |**8**|   |   |    |    |    |    | 90 |        | ? |
 <!--|$\vdots$||    |    |    |    |    |    |        |   |
-|**N**|   |   |    |    |    |    |    |        | $\Omega(N^4)$ |-->
+|**N**|   |   |    |    |    |    |    |        | ? |-->
 
 The results for rectangular boards with at most 25 spaces have been confirmed optimal by mathmasterzach by exhaustive computer search.
 
@@ -90,7 +90,7 @@ Expanded version of dgriff24's $4 \times 4$
 00201
 ```
 
-3 More designs by davidspencer6174
+3 More designs created by hand by davidspencer6174
 ```
 00010
 41023
@@ -113,7 +113,7 @@ Expanded version of dgriff24's $4 \times 4$
 ```
 
 ### $4 \times 6$
-By davidspencer6174
+Created by hand by davidspencer6174
 ```
 000130
 010422
@@ -150,7 +150,7 @@ Ex.
 ```
 
 ### $5 \times 5$
-[Hem's hemlock](https://pathology.gg/level/hem/hemlock)
+[Hem's hemlock (by hand)](https://pathology.gg/level/hem/hemlock)
 ```
 02400
 22220
@@ -160,7 +160,7 @@ Ex.
 ```
 
 ### $5 \times 6$
-By davidspencer6174
+Created by hand by davidspencer6174
 ```
 100000
 001022
@@ -170,7 +170,7 @@ By davidspencer6174
 ```
 
 ### $5 \times 7$
-By davidspencer6174
+Created by hand by davidspencer6174
 ```
 0041000
 0222210
@@ -180,7 +180,7 @@ By davidspencer6174
 ```
 
 ### $5 \times 8$
-By davidspencer6174
+Created by hand by davidspencer6174
 ```
 02001000
 12200010
@@ -190,7 +190,7 @@ By davidspencer6174
 ```
 
 ### $6 \times 6$
-By Hem
+Created by hand by Hem
 ```
 100001
 002200
@@ -201,7 +201,7 @@ By Hem
 ```
 
 ### $6 \times 7$
-By Hem
+Created by hand by Hem
 ```
 1010001
 1224200
@@ -212,7 +212,7 @@ By Hem
 ```
 
 ### $6 \times 8$
-By Hem
+Created by hand by Hem
 ```
 10000111
 00220011
@@ -223,7 +223,7 @@ By Hem
 ```
 
 ### $7 \times 7$
-By Hem
+Created by hand by Hem
 ```
 1110020
 0200220
@@ -235,7 +235,7 @@ By Hem
 ```
 
 ### $7 \times 8$
-By Hem
+Created by hand by Hem
 ```
 0000110
 0110022
@@ -248,7 +248,7 @@ By Hem
 ```
 
 ### $8 \times 8$
-[Hem's Boundary Unstable](https://pathology.gg/level/hem/boundary-unstable)
+[Hem's Boundary Unstable (by hand)](https://pathology.gg/level/hem/boundary-unstable)
 ```
 02000020
 12200220
@@ -267,9 +267,9 @@ We have the following results for small PP2 puzzles:
 |:---:|:-:|:--:|:--:|:---:|:---:|:---:|:----:|:------:|:-:|
 |**1**| 1 |  2 |  3 |   4 |   5 |   6 |   7  |        | $N - 1$ |
 |**2**| 2 |  4 |  6 |  10 |  16 |  19 |  24  |        | $\Theta(N^2)$ |
-|**3**|   | 10 | 16 |  32 |  49 |  67 |  91  |        | $ >= N^2 + 3N - 17$ |
-|**4**|   |    | 32 |  70 | 152 |   ? | 189  |        | ? |
-|**5**|   |    |    | 122 | 200 |   ? |   ?  |        | ? |
+|**3**|   | 10 | 16 |  32 |  49 |  67 |  91  |        | $\geq N^2 + 3N - 17$ |
+|**4**|   |    | 32 |  70 | 152 | 210 |   ?  |        | ? |
+|**5**|   |    |    | 122 | 206 |   ? |   ?  |        | ? |
 |**6**|   |    |    |     | 300 |   ? |   ?  |        | ? |
 |**7**|   |    |    |     |     |   ? | 386  |        | ? |
 |**8**|   |    |    |     |     |     | 504? |        | ? |
@@ -278,7 +278,7 @@ We have the following results for small PP2 puzzles:
 ### $2 \times N$
 The longest $2 \times 2$ and $2 \times 3$ match the results for PP1.
 
-The longest $2 \times 4$, 5, and 6, were found by LifereaperX:
+The longest $2 \times 4$, 5, and 6, were found by LifereaperX by hand:
 [LifereaperX's 2x4](https://pathology.gg/level/lifereaperx/2x4),
 [LifereaperX's 2x5](https://pathology.gg/level/lifereaperx/2x5),
 [LifereaperX's 2x6](https://pathology.gg/level/lifereaperx/2x6)
@@ -328,7 +328,7 @@ For $N = 11$ we have:
 The construction following $N = 11$ is similar to those above.
 
 ### $3 \times 3$
-[LifereaperX's 3x3](https://pathology.gg/level/lifereaperx/3x3)
+[LifereaperX's 3x3 (by hand)](https://pathology.gg/level/lifereaperx/3x3)
 ```
 060
 370
@@ -336,7 +336,7 @@ The construction following $N = 11$ is similar to those above.
 ```
 
 ### $3 \times 4$
-[LifereaperX's 3x4](https://pathology.gg/level/lifereaperx/3x4)
+[LifereaperX's 3x4 (by hand)](https://pathology.gg/level/lifereaperx/3x4)
 ```
 0413
 0210
@@ -344,7 +344,7 @@ The construction following $N = 11$ is similar to those above.
 ```
 
 ### $3 \times 5$
-By davidspencer6174 and mathmasterzach
+Created by hand by davidspencer6174 and mathmasterzach
 ```
 08555
 0BH29
@@ -368,7 +368,7 @@ Found by davidspencer6174 via computer search
 ```
 
 ### $3 \times 8$
-[davidspencer6174's Insular Gigantism](https://pathology.gg/level/davidspencer6174/insular-gigantism)
+[davidspencer6174's Insular Gigantism (via computer search)](https://pathology.gg/level/davidspencer6174/insular-gigantism)
 ```
 00C00005
 022F0A0C
@@ -376,7 +376,7 @@ Found by davidspencer6174 via computer search
 ```
 
 ### $4 \times 4$
-[RisingStar111's 4x4](https://pathology.gg/level/risingstar111/4x4)
+[RisingStar111's 4x4 (by hand)](https://pathology.gg/level/risingstar111/4x4)
 ```
 0600
 5JD0
@@ -385,7 +385,7 @@ Found by davidspencer6174 via computer search
 ```
 
 ### $4 \times 5$
-[davidspencer6174's Beyond Measure](https://pathology.gg/level/davidspencer6174/beyond-measure)
+[davidspencer6174's Beyond Measure (via computer search)](https://pathology.gg/level/davidspencer6174/beyond-measure)
 ```
 52020
 0F4E3
@@ -394,7 +394,7 @@ CG625
 ```
 
 ### $4 \times 6$
-[davidspencer6174's Break Infinity](https://pathology.gg/level/davidspencer6174/break-infinity)
+[davidspencer6174's Break Infinity (via computer search)](https://pathology.gg/level/davidspencer6174/break-infinity)
 ```
 000000
 0E0I90
@@ -402,17 +402,17 @@ CG625
 000465
 ```
 
-### $4 \times 8$
-[Reach's Yang-Mills Theory](https://pathology.gg/level/reach/yangmills-theory)
+### $4 \times 7$
+[mathmasterzach's Cassette Rewind (via computer search)](https://pathology.gg/level/mathmasterzach/cassette-rewind)
 ```
-50008565
-59F000I4
-53EH20F0
-58000000
+5084000
+5132DF0
+0BA2010
+5500600
 ```
 
 ### $5 \times 5$
-[davidspencer6174's Heaping Tablespoon](https://pathology.gg/level/davidspencer6174/heaping-tablespoon)
+[davidspencer6174's Heaping Tablespoon (via computer search)](https://pathology.gg/level/davidspencer6174/heaping-tablespoon)
 ```
 30200
 51020
@@ -422,13 +422,13 @@ CG625
 ```
 
 ### $5 \times 6$
-[Neonesque's Breaking a Barrier](https://pathology.gg/level/neonesque/breaking-a-barrier)
+[mathmasterzach's Car Battery (via computer search)](https://pathology.gg/level/mathmasterzach/car-battery)
 ```
-000005
-01C245
-020515
-0BB715
-000013
+051131
+0004D5
+0I2GF0
+0F0800
+000000
 ```
 
 ### $6 \times 6$
