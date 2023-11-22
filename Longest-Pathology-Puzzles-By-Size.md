@@ -263,16 +263,16 @@ Created by hand by Hem
 ## PP2/Pathology
 
 We have the following results for small PP2 puzzles:
-|     | 2 |  3 |  4 |  5  |  6  |  7  |   8  |$\cdots$| N |
-|:---:|:-:|:--:|:--:|:---:|:---:|:---:|:----:|:------:|:-:|
-|**1**| 1 |  2 |  3 |   4 |   5 |   6 |   7  |        | $N - 1$ |
-|**2**| 2 |  4 |  6 |  10 |  16 |  19 |  24  |        | $\Theta(N^2)$ |
-|**3**|   | 10 | 16 |  32 |  49 |  67 |  91  |        | $\geq N^2 + 3N - 17$ |
-|**4**|   |    | 32 |  70 | 152 | 210 |   ?  |        | ? |
-|**5**|   |    |    | 132 | 206 |   ? |   ?  |        | ? |
-|**6**|   |    |    |     | 300 |   ? |   ?  |        | ? |
-|**7**|   |    |    |     |     |   ? | 386  |        | ? |
-|**8**|   |    |    |     |     |     | 504? |        | ? |
+|     | 2 |  3 |  4 |  5  |  6  |  7  |   8  |   9  |  10  |  11  |  12  |  13  |  14  |  15  |$\cdots$| N |
+|:---:|:-:|:--:|:--:|:---:|:---:|:---:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:------:|:-:|
+|**1**| 1 |  2 |  3 |   4 |   5 |   6 |   7  |   8  |   9  |  10  |  11  |  12  |  13  |  14  |        | $N - 1$ |
+|**2**| 2 |  4 |  6 |  10 |  16 |  19 |  24  |  35  |  40  |  53  |  60  |  72  |  80  |  89  |        | $\Theta(N^2)$ |
+|**3**|   | 10 | 16 |  32 |  49 |  83 |  94  | 102  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | $\geq N^2 + 3N - 17$ |
+|**4**|   |    | 32 |  70 | 152 | 210 | 232  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
+|**5**|   |    |    | 132 | 221 |   ? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
+|**6**|   |    |    |     | 300 |   ? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
+|**7**|   |    |    |     |     |   ? | 386  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
+|**8**|   |    |    |     |     |     | 504? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 
 
 ### $2 \times N$
@@ -283,7 +283,7 @@ The longest $2 \times 4$, 5, and 6, were found by LifereaperX by hand:
 [LifereaperX's 2x5](https://pathology.gg/level/lifereaperx/2x5),
 [LifereaperX's 2x6](https://pathology.gg/level/lifereaperx/2x6)
 
-sspenst provides a general construction for an $2 \times N$ with $N > 5$.
+sspenst provides a general construction for an $2 \times N$ with $N > 5$ which is suboptimal but seemingly close to optimal:
 
 #### if $N = 0 \mod 3$ then we can achieve $\frac{N^2 + 2N}{3}$ steps
 
@@ -320,12 +320,56 @@ For $N = 8$ we have:
 31020050
 55042020
 ```
-For $N = 11$ we have:
+This construction is also similar.
+
+### $2 \times 9$
+Found by mathmasterzach by computer search
 ```
-31020005000
-55540202020
+550856064
+315600000
 ```
-The construction following $N = 11$ is similar to those above.
+
+### $2 \times 10$
+Found by mathmasterzach by computer search
+```
+3100560000
+5508506064
+```
+
+### $2 \times 11$
+Found by mathmasterzach by computer search
+```
+00800805513
+48080056055
+```
+
+### $2 \times 12$
+Found by mathmasterzach by computer search
+```
+550805600064
+315500600600
+```
+ 
+### $2 \times 13$
+Found by mathmasterzach by computer search
+```
+5508560000060
+3155560060064
+```
+
+### $2 \times 14$
+Found by mathmasterzach by computer search
+```
+55508560006064
+31155006000060
+```
+
+### $2 \times 15$
+Created by hand by mathmasterzach by modifying the $2 \times 12$
+```
+555080560006064
+311550060000600
+```
 
 ### $3 \times 3$
 [LifereaperX's 3x3 (by hand)](https://pathology.gg/level/lifereaperx/3x3)
@@ -360,19 +404,27 @@ Found by davidspencer6174 via computer search
 ```
 
 ### $3 \times 7$
-Found by davidspencer6174 via computer search
+[mathmasterzach's Analog Watch (via computer search)](https://pathology.gg/level/mathmasterzach/analog-watch)
 ```
-5604153
-0272D01
-0080005
+0000000
+0H20HG0
+0041035
 ```
 
 ### $3 \times 8$
-[davidspencer6174's Insular Gigantism (via computer search)](https://pathology.gg/level/davidspencer6174/insular-gigantism)
+[FlashBack's Insular Dwarfism (via computer search)](https://pathology.gg/level/flashback/insular-dwarfism)
 ```
-00C00005
-022F0A0C
-004G1053
+35114000
+0F0F2GG0
+0H000000
+```
+
+### $3 \times 9$
+Found by mathmasterzach via computer search
+```
+0004D1535
+0FCAH0D2G
+000000001
 ```
 
 ### $4 \times 4$
@@ -411,6 +463,15 @@ CG625
 5500600
 ```
 
+### $4 \times 8$
+[mathmasterzach's Rotary Phone (via computer search)](https://pathology.gg/level/mathmasterzach/rotary-phone)
+```
+50006060
+10B00020
+310112H0
+55000014
+```
+
 ### $5 \times 5$
 [davidspencer6174's Leap Year (via computer search)](https://pathology.gg/level/davidspencer6174/leap-year)
 ```
@@ -422,13 +483,13 @@ CG625
 ```
 
 ### $5 \times 6$
-[mathmasterzach's Car Battery (via computer search)](https://pathology.gg/level/mathmasterzach/car-battery)
+[davidspencer6174's Bigfoot (via computer search)](https://pathology.gg/level/davidspencer6174/bigfoot)
 ```
-051131
-0004D5
-0I2GF0
-0F0800
 000000
+0EEB60
+085I40
+5102G5
+031155
 ```
 
 ### $6 \times 6$
