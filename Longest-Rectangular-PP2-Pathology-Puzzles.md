@@ -15,7 +15,7 @@ In PP2/Pathology, all types of boxes are allowed and there can be holes.
 |**7**|   |    |    |     |     |   ? | 386  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 |**8**|   |    |    |     |     |     | 504? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 
-### $2 \times N$
+## $2 \times N$
 The longest $2 \times 2$ and $2 \times 3$ match the results for PP1.
 
 The longest $2 \times 4$, 5, and 6, were found by LifereaperX by hand:
@@ -25,7 +25,7 @@ The longest $2 \times 4$, 5, and 6, were found by LifereaperX by hand:
 
 sspenst provides a general construction for an $2 \times N$ with $N > 5$ which is suboptimal but seemingly close to optimal:
 
-#### if $N = 0 \mod 3$ then we can achieve $\frac{N^2 + 2N}{3}$ steps
+### If $N = 0 \mod 3$ then we can achieve $\frac{N^2 + 2N}{3}$ steps
 
 For $N = 6$ we have:
 ```
@@ -43,7 +43,7 @@ Between the last hole and the first box, ex.
 552024 -> 555202024 -> 555520202024
 ```
 
-#### if $N = 1 \mod 3$ then we can achieve $\frac{N^2 + 2N - 6}{3}$
+### If $N = 1 \mod 3$ then we can achieve $\frac{N^2 + 2N - 6}{3}$
 
 For $N = 7$ we have:
 ```
@@ -52,7 +52,7 @@ For $N = 7$ we have:
 ```
 The construction is similar to that of $N = 0 \mod 3$, but now there is a space between the boxes and the holes
 
-#### if $N = 2 \mod 3$ then we can achieve $\frac{N^2 + 2N - 14}{3}$
+### If $N = 2 \mod 3$ then we can achieve $\frac{N^2 + 2N - 14}{3}$
 
 For $N = 8$ we have:
 ```
@@ -61,56 +61,56 @@ For $N = 8$ we have:
 ```
 This construction is also similar.
 
-### $2 \times 9$
+## $2 \times 9$
 Found by mathmasterzach by computer search
 ```
 550856064
 315600000
 ```
 
-### $2 \times 10$
+## $2 \times 10$
 Found by mathmasterzach by computer search
 ```
 3100560000
 5508506064
 ```
 
-### $2 \times 11$
+## $2 \times 11$
 Found by mathmasterzach by computer search
 ```
 00800805513
 48080056055
 ```
 
-### $2 \times 12$
+## $2 \times 12$
 Found by mathmasterzach by computer search
 ```
 550805600064
 315500600600
 ```
  
-### $2 \times 13$
+## $2 \times 13$
 Found by mathmasterzach by computer search
 ```
 5508560000060
 3155560060064
 ```
 
-### $2 \times 14$
+## $2 \times 14$
 Found by mathmasterzach by computer search
 ```
 55508560006064
 31155006000060
 ```
 
-### $2 \times 15$
+## $2 \times 15$
 Created by hand by mathmasterzach by modifying the $2 \times 12$
 ```
 555080560006064
 311550060000600
 ```
 
-### $3 \times 3$
+## $3 \times 3$
 [LifereaperX's 3x3 (by hand)](https://pathology.gg/level/lifereaperx/3x3)
 ```
 060
@@ -118,7 +118,7 @@ Created by hand by mathmasterzach by modifying the $2 \times 12$
 140
 ```
 
-### $3 \times 4$
+## $3 \times 4$
 [LifereaperX's 3x4 (by hand)](https://pathology.gg/level/lifereaperx/3x4)
 ```
 0413
@@ -126,7 +126,7 @@ Created by hand by mathmasterzach by modifying the $2 \times 12$
 0255
 ```
 
-### $3 \times 5$
+## $3 \times 5$
 Created by hand by davidspencer6174 and mathmasterzach
 ```
 08555
@@ -134,7 +134,7 @@ Created by hand by davidspencer6174 and mathmasterzach
 04535
 ```
 
-### $3 \times 6$
+## $3 \times 6$
 Found by davidspencer6174 via computer search
 ```
 000085
@@ -142,7 +142,7 @@ Found by davidspencer6174 via computer search
 004153
 ```
 
-### $3 \times 7$
+## $3 \times 7$
 [mathmasterzach's Analog Watch (via computer search)](https://pathology.gg/level/mathmasterzach/analog-watch)
 ```
 0000000
@@ -150,7 +150,7 @@ Found by davidspencer6174 via computer search
 0041035
 ```
 
-### $3 \times 8$
+## $3 \times 8$
 [FlashBack's Insular Dwarfism (via computer search)](https://pathology.gg/level/flashback/insular-dwarfism)
 ```
 35114000
@@ -158,7 +158,7 @@ Found by davidspencer6174 via computer search
 0H000000
 ```
 
-### $3 \times 9$
+## $3 \times 9$
 Found by mathmasterzach via computer search
 ```
 50H000005
@@ -166,7 +166,7 @@ Found by mathmasterzach via computer search
 357014000
 ```
 
-### $3 \times 11$
+## $3 \times 11$
 Found by mathmasterzach via computer search
 ```
 08050000801
@@ -174,7 +174,7 @@ Found by mathmasterzach via computer search
 00560000041
 ```
 
-### $4 \times 4$
+## $4 \times 4$
 [RisingStar111's 4x4 (by hand)](https://pathology.gg/level/risingstar111/4x4)
 ```
 0600
@@ -183,7 +183,7 @@ Found by mathmasterzach via computer search
 5080
 ```
 
-### $4 \times 5$
+## $4 \times 5$
 [davidspencer6174's Beyond Measure (via computer search)](https://pathology.gg/level/davidspencer6174/beyond-measure)
 ```
 52020
@@ -192,7 +192,7 @@ CG625
 585B5
 ```
 
-### $4 \times 6$
+## $4 \times 6$
 [davidspencer6174's Break Infinity (via computer search)](https://pathology.gg/level/davidspencer6174/break-infinity)
 ```
 000000
@@ -201,7 +201,7 @@ CG625
 000465
 ```
 
-### $4 \times 7$
+## $4 \times 7$
 [mathmasterzach's Cassette Rewind (via computer search)](https://pathology.gg/level/mathmasterzach/cassette-rewind)
 ```
 5084000
@@ -210,7 +210,7 @@ CG625
 5500600
 ```
 
-### $4 \times 8$
+## $4 \times 8$
 [mathmasterzach's Rotary Phone (via computer search)](https://pathology.gg/level/mathmasterzach/rotary-phone)
 ```
 50006060
@@ -219,7 +219,7 @@ CG625
 55000014
 ```
 
-### $5 \times 5$
+## $5 \times 5$
 [davidspencer6174's Leap Year (via computer search)](https://pathology.gg/level/davidspencer6174/leap-year)
 ```
 5C400
@@ -229,7 +229,7 @@ CG625
 10000
 ```
 
-### $5 \times 6$
+## $5 \times 6$
 [davidspencer6174's Bigfoot (via computer search)](https://pathology.gg/level/davidspencer6174/bigfoot)
 ```
 000000
@@ -239,7 +239,7 @@ CG625
 031155
 ```
 
-### $6 \times 6$
+## $6 \times 6$
 [kjs0722's R8](https://pathology.gg/level/kjs0722/r8)
 ```
 550060
@@ -250,7 +250,7 @@ CG625
 055553
 ```
 
-### $7 \times 8$
+## $7 \times 8$
 By qqwref
 ```
 00013555
@@ -262,7 +262,7 @@ By qqwref
 10000000
 ```
 
-### $8 \times 8$
+## $8 \times 8$
 [qqwref's Tiny Torment](https://pathology.gg/level/qqwref/tiny-torment) (possibly not fully optimized for step count)
 ```
 00013555
