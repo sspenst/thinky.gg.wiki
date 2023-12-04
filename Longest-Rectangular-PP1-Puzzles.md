@@ -17,28 +17,28 @@ To preview and play any of these levels, just copy the level data into the [Path
 
 The results for boards with at most 25 spaces have been confirmed optimal by mathmasterzach by exhaustive computer search.
 
-### $1 \times N$
+## $1 \times N$
 Trivial construction of the form: `40...03`
 
-### $2 \times 2$
+## $2 \times 2$
 ```
 40
 03
 ```
 
-### $2 \times 3$
+## $2 \times 3$
 ```
 413
 000
 ```
 
-### $2 \times 4$
+## $2 \times 4$
 ```
 4113
 0000
 ```
 
-### $2 \times N$
+## $2 \times N$
 For odd $N \geq 5$, the optimal is a zig-zag pattern.
 ```
 41000
@@ -50,7 +50,7 @@ For even $N > 5$, the optimal is a zig-zag pattern with a delaying block at the 
 020003
 ```
 
-### $3 \times N$
+## $3 \times N$
 A lock with a long handle.
 ```
 00...020
@@ -58,7 +58,7 @@ A lock with a long handle.
 00...020
 ```
 
-### $4 \times 4$
+## $4 \times 4$
 Two very different solutions, found by Flashback and dgriff24 respectively.
 ```
 0410
@@ -73,7 +73,7 @@ Two very different solutions, found by Flashback and dgriff24 respectively.
 2020
 ```
 
-### $4 \times 5$
+## $4 \times 5$
 Expanded version of dgriff24's $4 \times 4$
 ```
 11130
@@ -104,7 +104,7 @@ Expanded version of dgriff24's $4 \times 4$
 10020
 ```
 
-### $4 \times 6$
+## $4 \times 6$
 Created by hand by davidspencer6174
 ```
 000130
@@ -113,7 +113,7 @@ Created by hand by davidspencer6174
 000201
 ```
 
-### $4 \times 7$
+## $4 \times 7$
 Expanded version of davidspencer6174's $4 \times 6$
 ```
 0000130
@@ -122,7 +122,7 @@ Expanded version of davidspencer6174's $4 \times 6$
 0000201
 ```
 
-### $4 \times 8$
+## $4 \times 8$
 Expanded version of davidspencer6174's $4 \times 6$
 ```
 00000130
@@ -131,7 +131,7 @@ Expanded version of davidspencer6174's $4 \times 6$
 00000201
 ```
 
-### $4 \times N$
+## $4 \times N$
 The best we know so far is a continuation of the above pattern with "wiggles":
 Ex.
 ```
@@ -141,7 +141,7 @@ Ex.
 000100000100201
 ```
 
-### $5 \times 5$
+## $5 \times 5$
 [Hem's hemlock (by hand)](https://pathology.gg/level/hem/hemlock)
 ```
 02400
@@ -151,7 +151,7 @@ Ex.
 10001
 ```
 
-### $5 \times 6$
+## $5 \times 6$
 Created by hand by davidspencer6174
 ```
 100000
@@ -161,7 +161,7 @@ Created by hand by davidspencer6174
 004101
 ```
 
-### $5 \times 7$
+## $5 \times 7$
 Created by hand by davidspencer6174
 ```
 0041000
@@ -171,7 +171,7 @@ Created by hand by davidspencer6174
 1000000
 ```
 
-### $5 \times 8$
+## $5 \times 8$
 Created by hand by davidspencer6174
 ```
 02001000
@@ -181,7 +181,7 @@ Created by hand by davidspencer6174
 00001000
 ```
 
-### $6 \times 6$
+## $6 \times 6$
 Created by hand by Hem
 ```
 100001
@@ -192,7 +192,7 @@ Created by hand by Hem
 020011
 ```
 
-### $6 \times 7$
+## $6 \times 7$
 Created by hand by Hem
 ```
 1010001
@@ -203,7 +203,7 @@ Created by hand by Hem
 1000001
 ```
 
-### $6 \times 8$
+## $6 \times 8$
 Created by hand by Hem
 ```
 10000111
@@ -214,7 +214,7 @@ Created by hand by Hem
 02000020
 ```
 
-### $7 \times 7$
+## $7 \times 7$
 Created by hand by Hem
 ```
 1110020
@@ -226,7 +226,7 @@ Created by hand by Hem
 1000011
 ```
 
-### $7 \times 8$
+## $7 \times 8$
 Created by hand by Hem
 ```
 0000110
@@ -239,7 +239,7 @@ Created by hand by Hem
 1100000
 ```
 
-### $8 \times 8$
+## $8 \times 8$
 [Hem's Boundary Unstable (by hand)](https://pathology.gg/level/hem/boundary-unstable)
 ```
 02000020
