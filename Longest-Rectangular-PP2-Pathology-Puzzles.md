@@ -10,7 +10,7 @@ In PP2/Pathology, all types of boxes are allowed and there can be holes.
 |**2**| 2 |  4 |  6 |  10 |  16 |  19 |  24  |  35  |  40  |  53  |  60  |  72  |  81  |  90  |        | $\Theta(N^2)$ |
 |**3**|   | 10 | 16 |  32 |  49 |  83 |  94  | 111  |   ?  | 136  |   ?  |   ?  |   ?  |   ?  |        | $\geq N^2 + 3N - 17$ |
 |**4**|   |    | 32 |  70 | 152 | 210 | 237  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
-|**5**|   |    |    | 132 | 240 | 307 |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
+|**5**|   |    |    | 146 | 240 | 307 |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 |**6**|   |    |    |     | 337 |   ? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 |**7**|   |    |    |     |     |   ? | 386  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 |**8**|   |    |    |     |     |     | 504? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
@@ -220,13 +220,13 @@ CG625
 ```
 
 ## $5 \times 5$
-[davidspencer6174's Leap Year (via computer search)](https://pathology.gg/level/davidspencer6174/leap-year)
+[davidspencer6174's Imperial Gallon (via computer search)](https://pathology.gg/level/davidspencer6174/imperial-gallon)
 ```
-5C400
-53F10
-07I00
-50220
-10000
+004D5
+0FD35
+00272
+0C705
+00205
 ```
 
 ## $5 \times 6$
