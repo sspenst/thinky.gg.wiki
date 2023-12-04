@@ -9,9 +9,9 @@ In PP2/Pathology, all types of boxes are allowed and there can be holes.
 |**1**| 1 |  2 |  3 |   4 |   5 |   6 |   7  |   8  |   9  |  10  |  11  |  12  |  13  |  14  |        | $N - 1$ |
 |**2**| 2 |  4 |  6 |  10 |  16 |  19 |  24  |  35  |  40  |  53  |  60  |  72  |  81  |  90  |        | $\Theta(N^2)$ |
 |**3**|   | 10 | 16 |  32 |  49 |  83 |  94  | 111  |   ?  | 136  |   ?  |   ?  |   ?  |   ?  |        | $\geq N^2 + 3N - 17$ |
-|**4**|   |    | 32 |  70 | 152 | 210 | 232  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
-|**5**|   |    |    | 132 | 221 |   ? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
-|**6**|   |    |    |     | 300 |   ? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
+|**4**|   |    | 32 |  70 | 152 | 210 | 237  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
+|**5**|   |    |    | 132 | 221 | 307 |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
+|**6**|   |    |    |     | 337 |   ? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 |**7**|   |    |    |     |     |   ? | 386  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 |**8**|   |    |    |     |     |     | 504? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 
@@ -97,14 +97,14 @@ Found by mathmasterzach by computer search
 ```
 
 ## $2 \times 14$
-Found by davidspencer6174 by computer search
+Found by davidspencer6174 and FlashBack by computer search
 ```
 4I0002020555F3
 00020B5H05A055
 ```
 
 ## $2 \times 15$
-Found by davidspencer6174 by computer search
+Found by davidspencer6174 and FlashBack by computer search
 ```
 420C00085H55553
 000I0C000506055
@@ -211,12 +211,12 @@ CG625
 ```
 
 ## $4 \times 8$
-[mathmasterzach's Rotary Phone (via computer search)](https://pathology.gg/level/mathmasterzach/rotary-phone)
+[davidspencer6174's Polar Night (via computer search)](https://pathology.gg/level/davidspencer6174/polar-night)
 ```
-50006060
-10B00020
-310112H0
-55000014
+00200001
+55G910F0
+014B0220
+31000000
 ```
 
 ## $5 \times 5$
@@ -239,15 +239,25 @@ CG625
 031155
 ```
 
-## $6 \times 6$
-[kjs0722's R8](https://pathology.gg/level/kjs0722/r8)
+## $5 \times 7$
+Found by davidspencer6174 by computer search
 ```
-550060
-02A7G0
-0F4090
-0EH000
-001111
-055553
+C500H00
+5082FH5
+00085IJ
+5C2H2H0
+53JH400
+```
+
+## $6 \times 6$
+[davidspencer6174's Double Quarter Pounder](https://pathology.gg/level/kjs0722/r8)
+```
+000000
+02J1C0
+0425H0
+11HJA0
+30F010
+550000
 ```
 
 ## $7 \times 8$
