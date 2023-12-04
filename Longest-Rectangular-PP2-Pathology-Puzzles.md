@@ -10,7 +10,7 @@ In PP2/Pathology, all types of boxes are allowed and there can be holes.
 |**2**| 2 |  4 |  6 |  10 |  16 |  19 |  24  |  35  |  40  |  53  |  60  |  72  |  81  |  90  |        | $\Theta(N^2)$ |
 |**3**|   | 10 | 16 |  32 |  49 |  83 |  94  | 111  |   ?  | 136  |   ?  |   ?  |   ?  |   ?  |        | $\geq N^2 + 3N - 17$ |
 |**4**|   |    | 32 |  70 | 152 | 210 | 237  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
-|**5**|   |    |    | 132 | 221 | 307 |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
+|**5**|   |    |    | 132 | 240 | 307 |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 |**6**|   |    |    |     | 337 |   ? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 |**7**|   |    |    |     |     |   ? | 386  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 |**8**|   |    |    |     |     |     | 504? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
@@ -230,13 +230,13 @@ CG625
 ```
 
 ## $5 \times 6$
-[davidspencer6174's Bigfoot (via computer search)](https://pathology.gg/level/davidspencer6174/bigfoot)
+Variant of [davidspencer6174's Bigfoot (via computer search)](https://pathology.gg/level/davidspencer6174/bigfoot)
 ```
-000000
-0EEB60
-085I40
-5102G5
-031155
+000E05
+FE0060
+5BE0I0
+0J4025
+536J50
 ```
 
 ## $5 \times 7$
