@@ -7,7 +7,7 @@ In PP2/Pathology, all types of boxes are allowed and there can be holes.
 |     | 2 |  3 |  4 |  5  |  6  |  7  |   8  |   9  |  10  |  11  |  12  |  13  |  14  |  15  |$\cdots$| N |
 |:---:|:-:|:--:|:--:|:---:|:---:|:---:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:------:|:-:|
 |**1**| 1 |  2 |  3 |   4 |   5 |   6 |   7  |   8  |   9  |  10  |  11  |  12  |  13  |  14  |        | $N - 1$ |
-|**2**| 2 |  4 |  6 |  10 |  16 |  19 |  24  |  35  |  40  |  53  |  60  |  72  |  80  |  89  |        | $\Theta(N^2)$ |
+|**2**| 2 |  4 |  6 |  10 |  16 |  19 |  24  |  35  |  40  |  53  |  60  |  72  |  81  |  90  |        | $\Theta(N^2)$ |
 |**3**|   | 10 | 16 |  32 |  49 |  83 |  94  | 111  |   ?  | 136  |   ?  |   ?  |   ?  |   ?  |        | $\geq N^2 + 3N - 17$ |
 |**4**|   |    | 32 |  70 | 152 | 210 | 232  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 |**5**|   |    |    | 132 | 221 |   ? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
@@ -97,17 +97,17 @@ Found by mathmasterzach by computer search
 ```
 
 ## $2 \times 14$
-Found by mathmasterzach by computer search
+Found by davidspencer6174 by computer search
 ```
-55508560006064
-31155006000060
+4I0002020555F3
+00020B5H05A055
 ```
 
 ## $2 \times 15$
-Created by hand by mathmasterzach by modifying the $2 \times 12$
+Found by davidspencer6174 by computer search
 ```
-555080560006064
-311550060000600
+420C00085H55553
+000I0C000506055
 ```
 
 ## $3 \times 3$
