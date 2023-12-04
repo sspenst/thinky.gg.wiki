@@ -179,7 +179,7 @@ Found by davidspencer6174 via computer search
 00000009
 ```
 
-$7 \times 7$
+## $7 \times 7$
 Found by davidspencer6174 via computer search
 ```
 00000F0
