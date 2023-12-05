@@ -10,7 +10,7 @@ In PP2/Pathology, all types of boxes are allowed and there can be holes.
 |**2**| 2 |  4 |  6 |  10 |  16 |  19 |  24  |  35  |  40  |  53  |  60  |  72  |  81  |  91  |        | $\Theta(N^2)$ |
 |**3**|   | 10 | 16 |  32 |  49 |  83 |  94  | 111  |   ?  | 136  |   ?  |   ?  |   ?  |   ?  |        | $\geq N^2 + 3N - 17$ |
 |**4**|   |    | 32 |  70 | 152 | 210 | 237  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
-|**5**|   |    |    | 146 | 240 | 307 |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
+|**5**|   |    |    | 146 | 240 | 308 |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 |**6**|   |    |    |     | 337 |   ? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 |**7**|   |    |    |     |     |   ? | 386  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 |**8**|   |    |    |     |     |     | 504? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
@@ -240,17 +240,17 @@ FE0060
 ```
 
 ## $5 \times 7$
-Found by davidspencer6174 by computer search
+[davidspencer6174's Barn's Broadside (via computer search)](https://pathology.gg/level/davidspencer6174/barns-broadside)
 ```
-C500H00
-5082FH5
-00085IJ
-5C2H2H0
-53JH400
+1000000
+5082FA0
+00C05I0
+51112H0
+5031400
 ```
 
 ## $6 \times 6$
-[davidspencer6174's Double Quarter Pounder](https://pathology.gg/level/kjs0722/r8)
+[davidspencer6174's Double Quarter Pounder (via computer search)](https://pathology.gg/level/kjs0722/r8)
 ```
 000000
 02J1C0
