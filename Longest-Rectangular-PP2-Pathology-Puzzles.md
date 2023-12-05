@@ -13,7 +13,7 @@ In PP2/Pathology, all types of boxes are allowed and there can be holes.
 |**5**|   |    |    | 146 | 240 | 308 |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 |**6**|   |    |    |     | 337 |   ? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 |**7**|   |    |    |     |     |   ? | 386  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
-|**8**|   |    |    |     |     |     | 504? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
+|**8**|   |    |    |     |     |     | 502? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 
 ## $2 \times N$
 The longest $2 \times 2$ and $2 \times 3$ match the results for PP1.
