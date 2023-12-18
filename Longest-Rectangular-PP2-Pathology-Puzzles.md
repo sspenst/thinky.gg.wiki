@@ -12,7 +12,7 @@ In PP2/Pathology, all types of boxes are allowed and there can be holes.
 |**4**|   |    | 32 |  70 | 152 | 210 | 237  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 |**5**|   |    |    | 146 | 240 | 308 |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 |**6**|   |    |    |     | 337 |   ? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
-|**7**|   |    |    |     |     |   ? | 386  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
+|**7**|   |    |    |     |     | 356 | 386  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 |**8**|   |    |    |     |     |     | 502? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 
 ## $2 \times N$
@@ -250,7 +250,7 @@ FE0060
 ```
 
 ## $6 \times 6$
-[davidspencer6174's Double Quarter Pounder (via computer search)](https://pathology.gg/level/kjs0722/r8)
+[davidspencer6174's Double Quarter Pounder (via computer search)](https://pathology.gg/level/davidspencer6174/double-quarter-pounder)
 ```
 000000
 02J1C0
@@ -258,6 +258,18 @@ FE0060
 11HJA0
 30F010
 550000
+```
+
+## $7 \times 7$
+By davidspencer6174 (via computer search)
+```
+5020015
+01H4D90
+0FE9200
+0053GEH
+HJFC010
+H0I0H50
+550F00J
 ```
 
 ## $7 \times 8$
