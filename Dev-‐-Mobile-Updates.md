@@ -1,4 +1,9 @@
-Here is a reference PR: https://github.com/sspenst/pathology/pull/1014
+# Reference PRs
+
+https://github.com/sspenst/pathology/pull/1014
+https://github.com/sspenst/pathology/pull/1063
+
+# Notes
 
 - Make changes to `App.tsx`
 - Update expo packages with `npx expo install --fix`: https://docs.expo.dev/workflow/upgrading-expo-sdk-walkthrough/
