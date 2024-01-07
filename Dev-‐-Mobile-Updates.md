@@ -1,7 +1,7 @@
 # Reference PRs
 
-https://github.com/sspenst/pathology/pull/1014
-https://github.com/sspenst/pathology/pull/1063
+- https://github.com/sspenst/pathology/pull/1014
+- https://github.com/sspenst/pathology/pull/1063
 
 # Notes
 
