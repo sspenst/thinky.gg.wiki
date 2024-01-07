@@ -27,6 +27,7 @@
   - To fix `Could not read /Users/sspenst/Documents/pathology/pathology-react-native/node_modules/expo-modules-core/android/build/downloads/boost_1_76_0.tar.gz`:
     - Download boost from here: https://source.ipfire.org/source-2.x/boost_1_76_0.tar.gz
     - Replace the file at that folder since it is not in GZIP format
+  - Expo 49 `app.json` fix for Notifee: https://github.com/invertase/notifee/issues/808#issuecomment-1644900367
 - If all is working, create builds with EAS (https://docs.expo.dev/build/setup/)
   - NOTE: comment out `google-services.json` and `GoogleService-Info.plist` from `.gitignore` as these files are required during the build
   - For Android, download the `.aab` file and submit manually on the Google Play Console
