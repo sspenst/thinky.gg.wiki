@@ -12,6 +12,9 @@ Here is a reference PR: https://github.com/sspenst/pathology/pull/1014
   - Make sure `java -version` matches Gradle build version
     - Check `gradle-wrapper.properties` for Gradle version and find the applicable Java version
     - Then set the correct version with `` export JAVA_HOME=`/usr/libexec/java_home -v 18.0` ``
+  - To fix `Could not read /Users/sspenst/Documents/pathology/pathology-react-native/node_modules/expo-modules-core/android/build/downloads/boost_1_76_0.tar.gz`:
+    - Download boost from here: https://source.ipfire.org/source-2.x/boost_1_76_0.tar.gz
+    - Replace the file at that folder since it is not in GZIP format
 - If all is working, create builds with EAS (https://docs.expo.dev/build/setup/)
   - NOTE: comment out `google-services.json` and `GoogleService-Info.plist` from `.gitignore` as these files are required during the build
   - For Android, download the `.aab` file and submit manually on the Google Play Console
