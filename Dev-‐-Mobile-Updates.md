@@ -5,7 +5,7 @@ Here is a reference PR: https://github.com/sspenst/pathology/pull/1014
 - Run `npx expo prebuild` to propagate these changes (https://docs.expo.dev/more/expo-cli/)
   - `/android` and `/ios` folders can be deleted and recreated from scratch with this command
   - This may be necessary to reset your local dev environment or if there are major changes to app.json (eg title change)
-  - If necessary, follow the steps here to setup Notifee: https://notifee.app/react-native/docs/ios/remote-notification-support#add-the-notification-service-extension
+  - If necessary, follow the steps here to setup Notifee: https://notifee.app/react-native/docs/ios/remote-notification-support
 - `npx expo run:ios` to test changes locally
   - If there are issues building, try removing `build/*` and `Pods/*` from `/ios`, and run `pod install` in `/ios`
 - If all is working, create builds with EAS (https://docs.expo.dev/build/setup/)
