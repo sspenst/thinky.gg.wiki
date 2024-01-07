@@ -2,6 +2,7 @@ Here is a reference PR: https://github.com/sspenst/pathology/pull/1014
 
 - Make changes to `App.tsx`
 - Update expo packages with `npx expo install --fix`: https://docs.expo.dev/workflow/upgrading-expo-sdk-walkthrough/
+  - Delete `/ios` to regenerate everything
 - Increment version and build numbers `app.json` (`version`, `buildNumber`, `versionCode`)
 - Run `npx expo prebuild` to propagate these changes (https://docs.expo.dev/more/expo-cli/)
   - `/android` and `/ios` folders can be deleted and recreated from scratch with this command
