@@ -1,9 +1,3 @@
-# Reference Code Changes
-
-- https://github.com/sspenst/pathology/pull/1014
-- https://github.com/sspenst/pathology/pull/1063
-- https://github.com/sspenst/pathology/commit/8af1ce995490c46048073e5f263e922fdaf1051b
-
 # Notes
 
 - Make changes to `App.tsx`
@@ -31,3 +25,8 @@
   - For iOS, submit with `eas submit -p ios`
     - Verify with TestFlight and submit
 
+# Reference Code Changes
+
+- https://github.com/sspenst/pathology/pull/1014
+- https://github.com/sspenst/pathology/pull/1063
+- https://github.com/sspenst/pathology/commit/8af1ce995490c46048073e5f263e922fdaf1051b
