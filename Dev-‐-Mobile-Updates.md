@@ -30,6 +30,7 @@
   - Expo 49 `app.json` fix for Notifee: https://github.com/invertase/notifee/issues/808#issuecomment-1644900367
 - If all is working, create builds with EAS (https://docs.expo.dev/build/setup/)
   - NOTE: comment out `google-services.json` and `GoogleService-Info.plist` from `.gitignore` as these files are required during the build
+  - `eas build -p ios`
   - For Android, download the `.aab` file and submit manually on the Google Play Console
   - For iOS, submit with `eas submit -p ios`
     - Verify with TestFlight and submit
