@@ -1,7 +1,8 @@
-# Reference PRs
+# Reference Code Changes
 
 - https://github.com/sspenst/pathology/pull/1014
 - https://github.com/sspenst/pathology/pull/1063
+- https://github.com/sspenst/pathology/commit/8af1ce995490c46048073e5f263e922fdaf1051b
 
 # Notes
 
@@ -13,11 +14,6 @@
   - `/android` and `/ios` folders can be deleted and recreated from scratch with this command
   - This may be necessary to reset your local dev environment or if there are major changes to app.json (eg title change)
   - If necessary, follow the steps here to setup Notifee: https://notifee.app/react-native/docs/ios/remote-notification-support
-- Add back the following lines to `Info.plist` since they get removed by prebuild:
-```xml
-    <key>EXDefaultScreenOrientationMask</key>
-    <string>UIInterfaceOrientationMaskAllButUpsideDown</string>
-```
 - `npx expo run:ios` to test iOS changes locally
   - If there are issues building, try removing `build/*` and `Pods/*` from `/ios`, and run `pod install` in `/ios`
 - `npx expo run:android` to test Android changes locally
