@@ -1,4 +1,4 @@
-# [Pathology Pro Features](https://pathology.gg/settings/pro)
+# Pro Features
 
 **<img src="https://github.com/sspenst/pathology/blob/main/public/pro.svg"> Pro badge next to your username**
 
