@@ -10,7 +10,7 @@ To preview and play any of these levels, just copy the level data into the [Path
 |**4**|    | 22 | 40 |  63 |  86 | 100 |        | ? |
 |**5**|    |    | 69 |  97 | 138 | 149 |        | ? |
 |**6**|    |    |    | 147 | 161 | 197 |        | ? |
-|**7**|    |    |    |     | 186 | 258 |        | ? |
+|**7**|    |    |    |     | 220 | 258 |        | ? |
 |**8**|    |    |    |     |     | 272 |        | ? |
 
 ## $3 \times 3$
@@ -182,13 +182,13 @@ Found by davidspencer6174 via computer search
 ## $7 \times 7$
 Found by davidspencer6174 via computer search
 ```
-00000F0
-00B60D2
-2D0821J
-023A000
-02140E0
-00BE1F0
-G000000
+0600011
+19G1011
+1041000
+0093AE0
+J7CBI00
+0070B60
+0000000
 ```
 
 ## $7 \times 8$
