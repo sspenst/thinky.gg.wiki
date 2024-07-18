@@ -8,7 +8,7 @@ To preview and play any of these levels, just copy the level data into the [Path
 |:---:|:--:|:--:|:--:|:---:|:---:|:---:|:------:|:-:|
 |**3**| 10 | 14 | 19 |  23 |  28 |  44 |        | ? |
 |**4**|    | 22 | 40 |  63 |  86 | 100 |        | ? |
-|**5**|    |    | 69 |  97 | 138 | 149 |        | ? |
+|**5**|    |    | 69 |  97 | 142 | 184 |        | ? |
 |**6**|    |    |    | 165 | 174 | 197 |        | ? |
 |**7**|    |    |    |     | 220 | 258 |        | ? |
 |**8**|    |    |    |     |     | 272 |        | ? |
@@ -127,23 +127,23 @@ Found by davidspencer6174 via computer search
 ```
 
 ## $5 \times 7$
-Found by davidspencer6174 via computer search
+[davidspencer6174's Quagmire](https://pathology.thinky.gg/level/davidspencer6174/quagmire)
 ```
-0000I06
-0C09B00
-084B3I0
-07G9600
-0000007
+1000004
+006CAD1
+013A000
+00BJG60
+0000000
 ```
 
 ## $5 \times 8$
-Found by davidspencer6174 via computer search
+[davidspencer6174's Walk-In Closet](https://pathology.thinky.gg/level/davidspencer6174/walkin-closet)
 ```
-00000060
-9B609080
-04978130
-09F07070
-0C000000
+00000000
+0E7D0B90
+010380A0
+00BHH010
+10041000
 ```
 
 ## $6 \times 6$
