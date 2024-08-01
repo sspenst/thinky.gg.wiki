@@ -7,11 +7,11 @@ To preview and play any of these levels, just copy the level data into the [Path
 |     |  3 |  4 |  5 |  6  |  7  |  8  |$\cdots$| N |
 |:---:|:--:|:--:|:--:|:---:|:---:|:---:|:------:|:-:|
 |**3**| 10 | 14 | 19 |  23 |  28 |  44 |        | ? |
-|**4**|    | 22 | 40 |  63 |  86 | 100 |        | ? |
-|**5**|    |    | 69 |  97 | 142 | 184 |        | ? |
-|**6**|    |    |    | 165 | 174 | 197 |        | ? |
-|**7**|    |    |    |     | 220 | 258 |        | ? |
-|**8**|    |    |    |     |     | 272 |        | ? |
+|**4**|    | 22 | 40 |  63 |  86 | 148 |        | ? |
+|**5**|    |    | 69 |  97 | 146 | 204 |        | ? |
+|**6**|    |    |    | 165 | 217 | 284 |        | ? |
+|**7**|    |    |    |     | 320 | 360 |        | ? |
+|**8**|    |    |    |     |     | 494 |        | ? |
 
 ## $3 \times 3$
 Found by davidspencer6174 via computer search
@@ -98,13 +98,7 @@ Found by davidspencer6174 via computer search
 ```
 
 ## $4 \times 8$
-Found by davidspencer6174 via computer search
-```
-00000000
-09609G90
-0073648C
-00060780
-```
+[Sea Block](https://pathology.thinky.gg/level/davidspencer6174/sea-block) found by davidspencer6174 via computer search
 
 ## $5 \times 5$
 Found by davidspencer6174 via computer search
@@ -127,23 +121,25 @@ Found by davidspencer6174 via computer search
 ```
 
 ## $5 \times 7$
-[davidspencer6174's Quagmire](https://pathology.thinky.gg/level/davidspencer6174/quagmire)
+Found by mathmasterzach via computer search
+
 ```
-1000004
-006CAD1
-013A000
-00BJG60
+000G000
+006C6D0
+J13A024
+00BJ062
 0000000
 ```
 
 ## $5 \times 8$
-[davidspencer6174's Walk-In Closet](https://pathology.thinky.gg/level/davidspencer6174/walkin-closet)
+Found by davidspencer6174 via computer search
+
 ```
-00000000
-0E7D0B90
-010380A0
-00BHH010
-10041000
+08000000
+01072ED0
+0C047390
+07C70900
+00000009
 ```
 
 ## $6 \times 6$
@@ -158,60 +154,60 @@ Found by davidspencer6174 via computer search
 ```
 
 ## $6 \times 7$
-Found by mathmasterzach via computer search
+Found by davidspencer6174 via computer search
 ```
-00G0009
-GHC0900
-C0FGB07
-0093AA0
-4J010A0
-D000000
+0000060
+GIF9640
+08007F8
+0I3D000
+00801H0
+6000000
 ```
 
 ## $6 \times 8$
 Found by davidspencer6174 via computer search
 ```
-00001400
-0C00C210
-0A0G0600
-737070A1
-0H11EFE0
-00000009
+0J000064
+069F0060
+08007CC8
+B1390000
+00B0A7A0
+00000000
 ```
 
 ## $7 \times 7$
 Found by davidspencer6174 via computer search
 ```
-0600011
-19G1011
-1041000
-0093AE0
-J7CBI00
-0070B60
+0000000
+010B760
+04I3A00
+1CD0061
+0H0J000
+070CA90
 0000000
 ```
 
 ## $7 \times 8$
 Found by davidspencer6174 via computer search
 ```
-00000000
-0EC76077
-0080F360
-070E4870
-0062G0H0
-0C8F0010
-0000C000
+0007000I
+08ED4600
+000A101C
+0C603900
+0B000C00
+0601B70F
+00070000
 ```
 
 ## $8 \times 8$
 Found by davidspencer6174 via computer search
 ```
-17000990
-66090I0H
-0B037060
-006E00C0
-0C870900
-06480770
-080D0909
-000J0080
+70001000
+00600800
+010BB1J0
+0413H00D
+1CD001A0
+0H090006
+070CB90G
+00000007
 ```
