@@ -132,15 +132,7 @@ J13A024
 ```
 
 ## $5 \times 8$
-Found by davidspencer6174 via computer search
-
-```
-08000000
-01072ED0
-0C047390
-07C70900
-00000009
-```
+[Inventory Management](https://pathology.thinky.gg/level/davidspencer6174/inventory-management) found by davidspencer6174 via computer search
 
 ## $6 \times 6$
 Found by davidspencer6174 via computer search
