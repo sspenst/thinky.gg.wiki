@@ -11,7 +11,7 @@ In PP2/Pathology, all types of boxes are allowed and there can be holes.
 |**3**|   | 10 | 16 |  32 |  49 |  83 |  94 | 111  |   ?  | 136  |   ?  |   ?  |   ?  |   ?  |        | $\geq N^2 + 3N - 17$ |
 |**4**|   |    | 32 |  70 | 152 | 210 | 237 |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 |**5**|   |    |    | 146 | 240 | 308 |   ? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
-|**6**|   |    |    |     | 337 |   ? |   ? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
+|**6**|   |    |    |     | 338 |   ? |   ? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 |**7**|   |    |    |     |     | 570 |   ? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 |**8**|   |    |    |     |     |     | 846 |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 
@@ -250,14 +250,14 @@ FE0060
 ```
 
 ## $6 \times 6$
-[davidspencer6174's Double Quarter Pounder (via computer search)](https://pathology.gg/level/davidspencer6174/double-quarter-pounder)
+[Reach and davidspencer6174's Crownbreaker (with computer aid)](https://pathology.thinky.gg/level/reach/crownbreaker)
 ```
 000000
-02J1C0
-0425H0
-11HJA0
-30F010
-550000
+0E0GD0
+0C2F00
+085241
+001113
+055555
 ```
 
 ## $7 \times 7$
