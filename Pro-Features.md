@@ -15,16 +15,16 @@
 
 **Private Collections**
 
-**[Search](https://pathology.gg/search)**
+**[Search](https://pathology.thinky.gg/search)**
 - Filter by block type
 - Filter by level dimensions
 - Sort by completed date
 
-**[User insights](https://pathology.gg/profile/sspenst/insights)**
+**[User insights](https://pathology.thinky.gg/profile/sspenst/insights)**
 - Play log for a user's levels
 - Top solvers for a user's levels
 - Daily and cumulative solves for a user
 - Graph of your solve times vs the average
 
-**[Play history](https://pathology.gg/play-history)**
+**[Play history](https://pathology.thinky.gg/play-history)**
 - View your play history and filter results
