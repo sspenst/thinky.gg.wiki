@@ -1,6 +1,6 @@
 This wiki page documents the longest known PP2/Pathology puzzles which fit within small $M \times N$ rectangles.
 
-To preview and play any of these levels, just copy the level data into the [Pathology Level Creator](https://pathology.gg/create)
+To preview and play any of these levels, just copy the level data into the [Pathology Level Creator](https://pathology.thinky.gg/create)
 
 In PP2/Pathology, all types of boxes are allowed and there can be holes.
 
@@ -19,9 +19,9 @@ In PP2/Pathology, all types of boxes are allowed and there can be holes.
 The longest $2 \times 2$ and $2 \times 3$ match the results for PP1.
 
 The longest $2 \times 4$, 5, and 6, were found by LifereaperX by hand:
-[LifereaperX's 2x4](https://pathology.gg/level/lifereaperx/2x4),
-[LifereaperX's 2x5](https://pathology.gg/level/lifereaperx/2x5),
-[LifereaperX's 2x6](https://pathology.gg/level/lifereaperx/2x6)
+[LifereaperX's 2x4](https://pathology.thinky.gg/level/lifereaperx/2x4),
+[LifereaperX's 2x5](https://pathology.thinky.gg/level/lifereaperx/2x5),
+[LifereaperX's 2x6](https://pathology.thinky.gg/level/lifereaperx/2x6)
 
 sspenst provides a general construction for an $2 \times N$ with $N > 5$ which is suboptimal but seemingly close to optimal:
 
@@ -111,7 +111,7 @@ Found by FlashBack by computer search
 ```
 
 ## $3 \times 3$
-[LifereaperX's 3x3 (by hand)](https://pathology.gg/level/lifereaperx/3x3)
+[LifereaperX's 3x3 (by hand)](https://pathology.thinky.gg/level/lifereaperx/3x3)
 ```
 060
 370
@@ -119,7 +119,7 @@ Found by FlashBack by computer search
 ```
 
 ## $3 \times 4$
-[LifereaperX's 3x4 (by hand)](https://pathology.gg/level/lifereaperx/3x4)
+[LifereaperX's 3x4 (by hand)](https://pathology.thinky.gg/level/lifereaperx/3x4)
 ```
 0413
 0210
@@ -143,7 +143,7 @@ Found by davidspencer6174 via computer search
 ```
 
 ## $3 \times 7$
-[mathmasterzach's Analog Watch (via computer search)](https://pathology.gg/level/mathmasterzach/analog-watch)
+[mathmasterzach's Analog Watch (via computer search)](https://pathology.thinky.gg/level/mathmasterzach/analog-watch)
 ```
 0000000
 0H20HG0
@@ -151,7 +151,7 @@ Found by davidspencer6174 via computer search
 ```
 
 ## $3 \times 8$
-[FlashBack's Insular Dwarfism (via computer search)](https://pathology.gg/level/flashback/insular-dwarfism)
+[FlashBack's Insular Dwarfism (via computer search)](https://pathology.thinky.gg/level/flashback/insular-dwarfism)
 ```
 35114000
 0F0F2GG0
@@ -175,7 +175,7 @@ Found by mathmasterzach via computer search
 ```
 
 ## $4 \times 4$
-[RisingStar111's 4x4 (by hand)](https://pathology.gg/level/risingstar111/4x4)
+[RisingStar111's 4x4 (by hand)](https://pathology.thinky.gg/level/risingstar111/4x4)
 ```
 0600
 5JD0
@@ -184,7 +184,7 @@ Found by mathmasterzach via computer search
 ```
 
 ## $4 \times 5$
-[davidspencer6174's Beyond Measure (via computer search)](https://pathology.gg/level/davidspencer6174/beyond-measure)
+[davidspencer6174's Beyond Measure (via computer search)](https://pathology.thinky.gg/level/davidspencer6174/beyond-measure)
 ```
 52020
 0F4E3
@@ -193,7 +193,7 @@ CG625
 ```
 
 ## $4 \times 6$
-[davidspencer6174's Break Infinity (via computer search)](https://pathology.gg/level/davidspencer6174/break-infinity)
+[davidspencer6174's Break Infinity (via computer search)](https://pathology.thinky.gg/level/davidspencer6174/break-infinity)
 ```
 000000
 0E0I90
@@ -202,7 +202,7 @@ CG625
 ```
 
 ## $4 \times 7$
-[mathmasterzach's Cassette Rewind (via computer search)](https://pathology.gg/level/mathmasterzach/cassette-rewind)
+[mathmasterzach's Cassette Rewind (via computer search)](https://pathology.thinky.gg/level/mathmasterzach/cassette-rewind)
 ```
 5084000
 5132DF0
@@ -211,7 +211,7 @@ CG625
 ```
 
 ## $4 \times 8$
-[davidspencer6174's Polar Night (via computer search)](https://pathology.gg/level/davidspencer6174/polar-night)
+[davidspencer6174's Polar Night (via computer search)](https://pathology.thinky.gg/level/davidspencer6174/polar-night)
 ```
 00200001
 55G910F0
@@ -220,7 +220,7 @@ CG625
 ```
 
 ## $5 \times 5$
-[davidspencer6174's Imperial Gallon (via computer search)](https://pathology.gg/level/davidspencer6174/imperial-gallon)
+[davidspencer6174's Imperial Gallon (via computer search)](https://pathology.thinky.gg/level/davidspencer6174/imperial-gallon)
 ```
 004D5
 0FD35
@@ -230,7 +230,7 @@ CG625
 ```
 
 ## $5 \times 6$
-Variant of [davidspencer6174's Bigfoot (via computer search)](https://pathology.gg/level/davidspencer6174/bigfoot)
+Variant of [davidspencer6174's Bigfoot (via computer search)](https://pathology.thinky.gg/level/davidspencer6174/bigfoot)
 ```
 000E05
 FE0060
@@ -240,7 +240,7 @@ FE0060
 ```
 
 ## $5 \times 7$
-[davidspencer6174's Barn's Broadside (via computer search)](https://pathology.gg/level/davidspencer6174/barns-broadside)
+[davidspencer6174's Barn's Broadside (via computer search)](https://pathology.thinky.gg/level/davidspencer6174/barns-broadside)
 ```
 1000000
 5082FA0
