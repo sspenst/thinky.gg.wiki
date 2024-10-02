@@ -1,8 +1,6 @@
 Each square in a level corresponds to one character in the level data string. Rows are separated by a newline character `\n`.
 
-You can find the codes for each level data type here:
-
-https://github.com/sspenst/pathology/blob/main/constants/levelDataType.ts#L2-L24
+You can find the codes for each level data type [here](https://github.com/sspenst/thinky.gg/blob/main/constants/tileType.ts).
 
 Here's an example of a level and its corresponding level data:
 
