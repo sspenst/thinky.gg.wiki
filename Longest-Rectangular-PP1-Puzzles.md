@@ -142,7 +142,7 @@ Ex.
 ```
 
 ## $5 \times 5$
-[Hem's hemlock (by hand)](https://pathology.gg/level/hem/hemlock)
+[Hem's hemlock (by hand)](https://pathology.thinky.gg/level/hem/hemlock)
 ```
 02400
 22220
@@ -240,7 +240,7 @@ Created by hand by Hem
 ```
 
 ## $8 \times 8$
-[Hem's Boundary Unstable (by hand)](https://pathology.gg/level/hem/boundary-unstable)
+[Hem's Boundary Unstable (by hand)](https://pathology.thinky.gg/level/hem/boundary-unstable)
 ```
 02000020
 12200220
