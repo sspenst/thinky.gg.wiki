@@ -2,7 +2,7 @@ This wiki page documents the longest known PP1 puzzles which fit within small $M
 
 In PP1, all boxes can be pushed from all sides and there are no holes.
 
-To preview and play any of these levels, just copy the level data into the [Pathology Level Creator](https://pathology.gg/create)
+To preview and play any of these levels, just copy the level data into the [Pathology Level Creator](https://pathology.thinky.gg/create)
 
 |     | 2 | 3 |  4 |  5 |  6 |  7 |  8 |$\cdots$| N |
 |:---:|:-:|:-:|:--:|:--:|:--:|:--:|:--:|:------:|:-:|
