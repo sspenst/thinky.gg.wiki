@@ -1,6 +1,6 @@
 Pathology has an automatic system to assign difficulties to levels based on user play time.
 
-## [Difficulty Categories](https://github.com/sspenst/thinky.gg/blob/main/components/difficultyDisplay.tsx)
+## [Difficulty Categories](https://github.com/sspenst/thinky.gg/blob/main/components/formatted/formattedDifficulty.tsx)
 
 || Name | Threshold |
 | - | - | - |
@@ -30,7 +30,7 @@ This results in the `🎓 Bachelors` difficulty category.
 
 If less than 10 users have played a level, it will show `⏳ Pending` instead of a difficulty category.
 
-## [Play Attempts](https://github.com/sspenst/thinky.gg/blob/main/pages/api/play-attempt/index.ts)
+## [Play Attempts](https://github.com/sspenst/thinky.gg/blob/main/helpers/play-attempts/postPlayAttempt.ts)
 
 While playing a level, requests are made every 15 seconds to track play time. If you complete a level and continue to play the same level, the extra play time is not included in the difficulty estimate calculation. However, this extra play time is still tracked in case a new record is set.
 
