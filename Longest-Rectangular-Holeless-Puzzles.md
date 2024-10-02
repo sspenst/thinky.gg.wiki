@@ -2,7 +2,7 @@ This wiki page documents the longest known Holeless Pathology puzzles which fit 
 
 All types of boxes are allowed, but there are no holes.
 
-To preview and play any of these levels, just copy the level data into the [Pathology Level Creator](https://pathology.gg/create)
+To preview and play any of these levels, just copy the level data into the [Pathology Level Creator](https://pathology.thinky.gg/create)
 
 |     |  3 |  4 |  5 |  6  |  7  |  8  |$\cdots$| N |
 |:---:|:--:|:--:|:--:|:---:|:---:|:---:|:------:|:-:|
