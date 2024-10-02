@@ -14,7 +14,7 @@
   - Make sure `java -version` matches Gradle build version
     - Check `gradle-wrapper.properties` for Gradle version and find the applicable Java version
     - Then set the correct version with `` export JAVA_HOME=`/usr/libexec/java_home -v 18.0` ``
-  - To fix `Could not read /Users/sspenst/Documents/pathology/pathology-react-native/node_modules/expo-modules-core/android/build/downloads/boost_1_76_0.tar.gz`:
+  - To fix `Could not read /Users/sspenst/Documents/thinky.gg/thinky-react-native/node_modules/expo-modules-core/android/build/downloads/boost_1_76_0.tar.gz`:
     - Download boost from here: https://source.ipfire.org/source-2.x/boost_1_76_0.tar.gz
     - Replace the file at that folder since it is not in GZIP format
   - Expo 49 `app.json` fix for Notifee: https://github.com/invertase/notifee/issues/808#issuecomment-1644900367
@@ -27,6 +27,6 @@
 
 # Reference Code Changes
 
-- https://github.com/sspenst/pathology/pull/1014
-- https://github.com/sspenst/pathology/pull/1063
-- https://github.com/sspenst/pathology/commit/8af1ce995490c46048073e5f263e922fdaf1051b
+- https://github.com/sspenst/thinky.gg/pull/1014
+- https://github.com/sspenst/thinky.gg/pull/1063
+- https://github.com/sspenst/thinky.gg/commit/8af1ce995490c46048073e5f263e922fdaf1051b
