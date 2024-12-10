@@ -11,8 +11,8 @@ To preview and play any of these levels, just copy the level data into the [Path
 |**3**|   | 8 | 11 | 14 | 17 | 20 | 23 |        | $3 N - 1$ |
 |**4**|   |   | 14 | 18 | 26 | 30 | 34 |        | $4 (N + \lfloor\frac{N}{3}\rfloor) - 6$ |
 |**5**|   |   |    | 34 | 40 | 46 | 54 |        | ? |
-|**6**|   |   |    |    | 49 | 59 | 65 |        | ? |
-|**7**|   |   |    |    |    | 67 | 78 |        | ? |
+|**6**|   |   |    |    | 49 | 59 | 69 |        | ? |
+|**7**|   |   |    |    |    | 67 | 79 |        | ? |
 |**8**|   |   |    |    |    |    | 90 |        | ? |
 
 The results for boards with at most 25 spaces have been confirmed optimal by mathmasterzach by exhaustive computer search.
@@ -206,12 +206,14 @@ Created by hand by Hem
 ## $6 \times 8$
 Created by hand by Hem
 ```
-10000111
-00220011
-02231001
-04220200
-12200220
-02000020
+000011
+022001
+002200
+022310
+042202
+222020
+020020
+220200
 ```
 
 ## $7 \times 7$
@@ -229,9 +231,9 @@ Created by hand by Hem
 ## $7 \times 8$
 Created by hand by Hem
 ```
-0000110
-0110022
-0140220
+0000010
+1012022
+0024220
 0222200
 0232000
 0010220
