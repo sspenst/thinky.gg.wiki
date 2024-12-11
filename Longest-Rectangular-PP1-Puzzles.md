@@ -12,8 +12,8 @@ To preview and play any of these levels, just copy the level data into the [Path
 |**4**|   |   | 14 | 18 | 26 | 30 | 34 |        | $4 (N + \lfloor\frac{N}{3}\rfloor) - 6$ |
 |**5**|   |   |    | 34 | 40 | 46 | 54 |        | ? |
 |**6**|   |   |    |    | 49 | 59 | 69 |        | ? |
-|**7**|   |   |    |    |    | 67 | 79 |        | ? |
-|**8**|   |   |    |    |    |    | 90 |        | ? |
+|**7**|   |   |    |    |    | 68 | 79 |        | ? |
+|**8**|   |   |    |    |    |    | 94 |        | ? |
 
 The results for boards with at most 25 spaces have been confirmed optimal by mathmasterzach by exhaustive computer search.
 
@@ -219,13 +219,13 @@ Created by hand by Hem
 ## $7 \times 7$
 Created by hand by Hem
 ```
-1110020
-0200220
-1220200
-0422020
-0223100
-0022001
-1000011
+0000010
+0012022
+0140220
+0222200
+0232000
+0010222
+1002000
 ```
 
 ## $7 \times 8$
@@ -242,14 +242,14 @@ Created by hand by Hem
 ```
 
 ## $8 \times 8$
-[Hem's Boundary Unstable (by hand)](https://pathology.thinky.gg/level/hem/boundary-unstable)
+Created by hand by Hem
 ```
 02000020
 12200220
-10220200
-00022001
+00220200
+02022020
 01002200
 01142310
 00112200
-10000001
+00000001
 ```
