@@ -193,7 +193,7 @@ Created by hand by Hem
 ```
 
 ## $6 \times 7$
-Created by hand by Hem
+Created by hand by Hem (Modified version of [Cup Noodle](https://pathology.thinky.gg/level/hem/cup-noodle))
 ```
 1010001
 1224200
@@ -242,7 +242,7 @@ Created by hand by Hem
 ```
 
 ## $8 \times 8$
-Created by hand by Hem
+Created by hand by Hem (Modified version of [Boundary Unstable](https://pathology.thinky.gg/level/hem/boundary-unstable))
 ```
 02000020
 12200220
