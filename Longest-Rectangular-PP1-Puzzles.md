@@ -12,7 +12,7 @@ To preview and play any of these levels, just copy the level data into the [Path
 |**4**|   |   | 14 | 18 | 26 | 30 | 34 |        | $4 (N + \lfloor\frac{N}{3}\rfloor) - 6$ |
 |**5**|   |   |    | 34 | 40 | 46 | 54 |        | ? |
 |**6**|   |   |    |    | 49 | 59 | 69 |        | ? |
-|**7**|   |   |    |    |    | 68 | 79 |        | ? |
+|**7**|   |   |    |    |    | 68 | 80 |        | ? |
 |**8**|   |   |    |    |    |    | 94 |        | ? |
 
 The results for boards with at most 25 spaces have been confirmed optimal by mathmasterzach by exhaustive computer search.
@@ -232,8 +232,8 @@ Created by hand by Hem
 Created by hand by Hem
 ```
 0000010
-1012022
-0024220
+0012022
+0140220
 0222200
 0232000
 0010220
