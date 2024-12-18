@@ -211,12 +211,12 @@ CG625
 ```
 
 ## $4 \times 8$
-[davidspencer6174's Polar Night (via computer search)](https://pathology.thinky.gg/level/davidspencer6174/polar-night)
+[davidspencer6174's Wide Load (via computer search)](https://pathology.thinky.gg/level/davidspencer6174/wide-load)
 ```
-00200001
-55G910F0
-014B0220
-31000000
+10000050
+00J0IC85
+0EHC23A5
+00004605
 ```
 
 ## $5 \times 5$
