@@ -8,7 +8,7 @@ To preview and play any of these levels, just copy the level data into the [Path
 |:---:|:--:|:--:|:--:|:---:|:---:|:---:|:------:|:-:|
 |**3**| 10 | 14 | 19 |  23 |  28 |  44 |        | ? |
 |**4**|    | 22 | 40 |  63 |  86 | 148 |        | ? |
-|**5**|    |    | 69 | 113 | 146 | 204 |        | ? |
+|**5**|    |    | 69 | 113 | 163 | 204 |        | ? |
 |**6**|    |    |    | 165 | 217 | 284 |        | ? |
 |**7**|    |    |    |     | 320 | 360 |        | ? |
 |**8**|    |    |    |     |     | 494 |        | ? |
@@ -121,14 +121,13 @@ Found by davidspencer6174 via computer search
 ```
 
 ## $5 \times 7$
-Found by mathmasterzach via computer search
-
+[Found by davidspencer6174 via computer search](https://pathology.thinky.gg/level/archive/5x7-holeless-163)
 ```
-000G000
-006C6D0
-J13A024
-00BJ062
-0000000
+0008011
+0C49000
+0BB83B0
+080A0A0
+0001000
 ```
 
 ## $5 \times 8$
