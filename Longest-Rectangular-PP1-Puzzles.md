@@ -13,7 +13,7 @@ To preview and play any of these levels, just copy the level data into the [Path
 |**5**|   |   |    | 34 | 40 | 46 |  54 |        | ? |
 |**6**|   |   |    |    | 49 | 59 |  69 |        | ? |
 |**7**|   |   |    |    |    | 72 | 114 |        | ? |
-|**8**|   |   |    |    |    |    |   ? |        | ? |
+|**8**|   |   |    |    |    |    | 130 |        | ? |
 
 The results for boards with at most 25 spaces have been confirmed optimal by mathmasterzach by exhaustive computer search.
 
@@ -241,4 +241,14 @@ Created by hand by Hem
 ```
 
 ## $8 \times 8$
-Created by hand by you?
+Created by hand by Hem, based on davidspencer6174's onion levels.
+```
+00010001
+01000101
+01111100
+01010020
+01222200
+01023220
+00201422
+10000010
+```
