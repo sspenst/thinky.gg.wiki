@@ -4,16 +4,16 @@ In PP1, all boxes can be pushed from all sides and there are no holes.
 
 To preview and play any of these levels, just copy the level data into the [Pathology Level Creator](https://pathology.thinky.gg/create)
 
-|     | 2 | 3 |  4 |  5 |  6 |  7 |  8 |$\cdots$| N |
-|:---:|:-:|:-:|:--:|:--:|:--:|:--:|:--:|:------:|:-:|
-|**1**| 1 | 2 |  3 |  4 |  5 |  6 |  7 |        | $N - 1$ |
-|**2**| 2 | 4 |  5 |  7 |  9 | 10 | 12 |        | $\lfloor\frac{3N}{2}\rfloor$ |
-|**3**|   | 8 | 11 | 14 | 17 | 20 | 23 |        | $3 N - 1$ |
-|**4**|   |   | 14 | 18 | 26 | 30 | 34 |        | $4 (N + \lfloor\frac{N}{3}\rfloor) - 6$ |
-|**5**|   |   |    | 34 | 40 | 46 | 54 |        | ? |
-|**6**|   |   |    |    | 49 | 59 | 69 |        | ? |
-|**7**|   |   |    |    |    | 72 | 80 |        | ? |
-|**8**|   |   |    |    |    |    | 94 |        | ? |
+|     | 2 | 3 |  4 |  5 |  6 |  7 |   8 |$\cdots$| N |
+|:---:|:-:|:-:|:--:|:--:|:--:|:--:|:---:|:------:|:-:|
+|**1**| 1 | 2 |  3 |  4 |  5 |  6 |   7 |        | $N - 1$ |
+|**2**| 2 | 4 |  5 |  7 |  9 | 10 |  12 |        | $\lfloor\frac{3N}{2}\rfloor$ |
+|**3**|   | 8 | 11 | 14 | 17 | 20 |  23 |        | $3 N - 1$ |
+|**4**|   |   | 14 | 18 | 26 | 30 |  34 |        | $4 (N + \lfloor\frac{N}{3}\rfloor) - 6$ |
+|**5**|   |   |    | 34 | 40 | 46 |  54 |        | ? |
+|**6**|   |   |    |    | 49 | 59 |  69 |        | ? |
+|**7**|   |   |    |    |    | 72 | 114 |        | ? |
+|**8**|   |   |    |    |    |    |   ? |        | ? |
 
 The results for boards with at most 25 spaces have been confirmed optimal by mathmasterzach by exhaustive computer search.
 
@@ -229,27 +229,16 @@ Created by hand by Hem
 ```
 
 ## $7 \times 8$
-Created by hand by Hem
+[Found by davidspencer6174 via computer search](https://pathology.thinky.gg/level/davidspencer6174/peeling-the-onion)
 ```
-0000010
-0012022
-0140220
-0222200
-0232000
-0010220
-1002022
-1100000
+00000001
+01111100
+01010020
+01222200
+01023220
+00201422
+10000010
 ```
 
 ## $8 \times 8$
-Created by hand by Hem (Modified version of [Boundary Unstable](https://pathology.thinky.gg/level/hem/boundary-unstable))
-```
-02000020
-12200220
-00220200
-02022020
-01002200
-01142310
-00112200
-00000001
-```
+Created by hand by you?
