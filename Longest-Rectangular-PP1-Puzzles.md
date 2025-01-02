@@ -12,7 +12,7 @@ To preview and play any of these levels, just copy the level data into the [Path
 |**4**|   |   | 14 | 18 | 26 | 30 | 34 |        | $4 (N + \lfloor\frac{N}{3}\rfloor) - 6$ |
 |**5**|   |   |    | 34 | 40 | 46 | 54 |        | ? |
 |**6**|   |   |    |    | 49 | 59 | 69 |        | ? |
-|**7**|   |   |    |    |    | 68 | 80 |        | ? |
+|**7**|   |   |    |    |    | 72 | 80 |        | ? |
 |**8**|   |   |    |    |    |    | 94 |        | ? |
 
 The results for boards with at most 25 spaces have been confirmed optimal by mathmasterzach by exhaustive computer search.
@@ -217,15 +217,15 @@ Created by hand by Hem
 ```
 
 ## $7 \times 7$
-Created by hand by Hem
+[Found by davidspencer6174 via computer search](https://pathology.thinky.gg/level/davidspencer6174/peeling-the-shallot)
 ```
-0000010
-0012022
-0140220
-0222200
-0232000
-0010222
-1002000
+4102001
+0202200
+0202310
+0202200
+0102020
+0011100
+1000001
 ```
 
 ## $7 \times 8$
