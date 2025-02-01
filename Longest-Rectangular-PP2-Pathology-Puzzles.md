@@ -10,7 +10,7 @@ In PP2/Pathology, all types of boxes are allowed and there can be holes.
 |**2**| 2 |  4 |  6 |  10 |  16 |  19 |  24 |  35  |  40  |  53  |  60  |  72  |  81  |  91  |        | $\Theta(N^2)$ |
 |**3**|   | 10 | 16 |  32 |  49 |  83 |  94 | 114  | 140  |   ?  |   ?  |   ?  |   ?  |   ?  |        | $\geq N^2 + 3N - 17$ |
 |**4**|   |    | 32 |  70 | 152 | 210 | 240 |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
-|**5**|   |    |    | 146 | 240 | 308 |   ? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
+|**5**|   |    |    | 149 | 240 | 308 |   ? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 |**6**|   |    |    |     | 338 |   ? |   ? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 |**7**|   |    |    |     |     | 570 |   ? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 |**8**|   |    |    |     |     |     | 846 |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
@@ -220,13 +220,13 @@ CG625
 ```
 
 ## $5 \times 5$
-[davidspencer6174's Imperial Gallon (via computer search)](https://pathology.thinky.gg/level/davidspencer6174/imperial-gallon)
+[davidspencer6174's Capital C (via computer search)](https://pathology.thinky.gg/level/davidspencer6174/capital-c)
 ```
-004D5
-0FD35
-00272
-0C705
-00205
+53005
+0EF21
+0I400
+0B820
+00000
 ```
 
 ## $5 \times 6$
