@@ -7,13 +7,13 @@ To preview and play any of these levels, just copy the level data into the [Path
 |     |  3 |  4 |  5 |  6  |  7  |  8  |$\cdots$| N |
 |:---:|:--:|:--:|:--:|:---:|:---:|:---:|:------:|:-:|
 |**3**| 10 | 14 | 19 |  23 |  28 |  44 |        | ? |
-|**4**|    | 22 | 40 |  63 |  86 | 148 |        | ? |
+|**4**|    | 22 | 40 |  63 |  87 | 148 |        | ? |
 |**5**|    |    | 69 | 113 | 163 | 204 |        | ? |
 |**6**|    |    |    | 165 | 217 | 284 |        | ? |
 |**7**|    |    |    |     | 320 | 360 |        | ? |
 |**8**|    |    |    |     |     | 494 |        | ? |
 
-The 3xN, 4x4, 4x5, 4x6, and 5x5 have been confirmed optimal by exhaustive computer search.
+The 3xN, 4x4-7, and 5x5 have been confirmed optimal by exhaustive computer search.
 
 ## $3 \times 3$
 Found by davidspencer6174 via computer search
@@ -91,16 +91,29 @@ F208B0
 ```
 
 ## $4 \times 7$
-Found by davidspencer6174 via computer search
+[Titan in The Night](https://pathology.thinky.gg/level/mazewindu/4x7-holeless-87-titan-in-the-night) by davidspencer6174, mathmasterzach, and RisingStar111 via computer search
 ```
-0000000
-0G01AD0
-0H36482
-0000110
+1000
+0C60
+03C0
+0100
+0E41
+0E60
+0000
 ```
 
 ## $4 \times 8$
 [Sea Block](https://pathology.thinky.gg/level/davidspencer6174/sea-block) found by davidspencer6174 via computer search
+```
+0000
+01G0
+0000
+1E20
+0410
+0A32
+0CA0
+0020
+```
 
 ## $5 \times 5$
 Found by davidspencer6174 via computer search
