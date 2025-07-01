@@ -13,7 +13,7 @@ To preview and play any of these levels, just copy the level data into the [Path
 |**7**|    |    |    |     | 320 | 360 |        | ? |
 |**8**|    |    |    |     |     | 494 |        | ? |
 
-The 3xN, 4x4-7, and 5x5 have been confirmed optimal by exhaustive computer search.
+The 3xN, 4x4-8, and 5x5-6 have been confirmed optimal by exhaustive computer search.
 
 ## $3 \times 3$
 Found by davidspencer6174 via computer search
