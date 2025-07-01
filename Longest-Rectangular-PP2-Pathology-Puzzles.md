@@ -15,7 +15,7 @@ In PP2/Pathology, all types of boxes are allowed and there can be holes.
 |**7**|   |    |    |     |     | 570 |   ? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 |**8**|   |    |    |     |     |     | 846 |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 
-The 2x2-11, 3x3-6, and 4x4 have been confirmed optimal by exhaustive computer search.
+The 2x2-11, 3x3-7, and 4x4 have been confirmed optimal by exhaustive computer search.
 
 ## $2 \times N$
 The longest $2 \times 2$ and $2 \times 3$ match the results for PP1.
