@@ -8,12 +8,12 @@ In PP2/Pathology, all types of boxes are allowed and there can be holes.
 |:---:|:-:|:--:|:--:|:---:|:---:|:---:|:---:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:------:|:-:|
 |**1**| 1 |  2 |  3 |   4 |   5 |   6 |   7 |   8  |   9  |  10  |  11  |  12  |  13  |  14  |        | $N - 1$ |
 |**2**| 2 |  4 |  6 |  10 |  16 |  19 |  24 |  35  |  40  |  53  |  60  |  72  |  81  |  91  |        | $\Theta(N^2)$ |
-|**3**|   | 10 | 16 |  32 |  49 |  83 |  94 | 114  | 140  |   ?  |   ?  |   ?  |   ?  |   ?  |        | $\geq N^2 + 3N - 17$ |
-|**4**|   |    | 32 |  70 | 152 | 210 | 240 |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
+|**3**|   | 10 | 16 |  32 |  49 |  83 |  94 | 126  | 140  |   ?  |   ?  |   ?  |   ?  |   ?  |        | $\geq N^2 + 3N - 17$ |
+|**4**|   |    | 32 |  70 | 152 | 210 | 251 |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 |**5**|   |    |    | 149 | 240 | 308 |   ? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
-|**6**|   |    |    |     | 338 |   ? |   ? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
+|**6**|   |    |    |     | 341 |   ? |   ? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 |**7**|   |    |    |     |     | 570 |   ? |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
-|**8**|   |    |    |     |     |     | 846 |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
+|**8**|   |    |    |     |     |     |1025 |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |   ?  |        | ? |
 
 The 2x2-12, 3x3-7, and 4x4 have been confirmed optimal by exhaustive computer search.
 
@@ -161,11 +161,11 @@ Found by davidspencer6174 via computer search
 ```
 
 ## $3 \times 9$
-Found by davidspencer6174 via computer search
+[Reach's Blessed Veil (via computer search)](https://pathology.thinky.gg/level/mazewindu/3x9-126-blessed-veil)
 ```
-5000F0048
-F2HCF0AE1
-50020F530
+000H0A535
+0FHHF0FA0
+00040C500
 ```
 
 ## $3 \times 10$
@@ -213,12 +213,12 @@ CG625
 ```
 
 ## $4 \times 8$
-[davidspencer6174's Wide Load (via computer search)](https://pathology.thinky.gg/level/davidspencer6174/wide-load)
+[Reach's and Risingstar111's Crystal in the Dusk (via computer search)](https://pathology.thinky.gg/level/mazewindu/4x8-251-crystal-in-the-dusk)
 ```
-10000050
-00J0IC85
-0EHC23A5
-00004605
+04100055
+022D0060
+0E0F70D5
+000000B3
 ```
 
 ## $5 \times 5$
@@ -252,14 +252,14 @@ FE0060
 ```
 
 ## $6 \times 6$
-[Reach and davidspencer6174's Crownbreaker (with computer aid)](https://pathology.thinky.gg/level/reach/crownbreaker)
+[davidspencer6174's Giant Golden-Crowned Flying Fox (via computer search)](https://pathology.thinky.gg/level/davidspencer6174/giant-goldencrowned-flying-fox)
 ```
+000011
+022000
+04F960
+7A0350
+017D50
 000000
-0E0GD0
-0C2F00
-085241
-001113
-055555
 ```
 
 ## $7 \times 7$
@@ -287,14 +287,14 @@ By mathmasterzach (via computer search)
 ```
 
 ## $8 \times 8$
-By qqwref
+[Risingstar111's Reality (with computer aid](https://pathology.thinky.gg/level/risingstar111/reality)
 ```
-53100000
-51102220
-51101000
-51101020
-51000100
-51010120
-04I0I020
-0I000000
+10001000
+10I00020
+10101120
+0010C560
+091121G0
+02560000
+457510C1
+15055535
 ```
