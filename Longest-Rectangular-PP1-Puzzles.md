@@ -15,7 +15,7 @@ To preview and play any of these levels, just copy the level data into the [Path
 |**7**|   |   |    |    |    | 72 | 114 |        | ? |
 |**8**|   |   |    |    |    |    | 130 |        | ? |
 
-The results for boards with at most 54 moves have been confirmed optimal by exhaustive computer search.
+The results for boards with at most 59 moves have been confirmed optimal by exhaustive computer search.
 
 ## $1 \times N$
 Trivial construction of the form: `40...03`
